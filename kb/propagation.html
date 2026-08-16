@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#2f5d3a">
+
+  <title>Grafting & Propagation for Tropical Fruit Trees | GrowEssential</title>
+  <meta name="description" content="Which tropical crops come true from seed and which need grafting, four things temperate manuals get wrong in the tropics, a full air-layering protocol, and why no seed bank exists for cacao or avocado.">
+  <link rel="canonical" href="https://growessential.com/kb/propagation">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700;9..144,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: { extend: {
+        colors: {
+          soil:   { 50:'#faf7f0', 100:'#f5f1e8', 200:'#e8dfc8', 300:'#d4c39e', 400:'#b89a6b', 500:'#8a6b3d', 600:'#6b5028', 700:'#4a3719', 800:'#2d2010' },
+          leaf:   { 50:'#f0f7f1', 100:'#d8ebdc', 200:'#a8d2b1', 300:'#6fad7d', 400:'#458859', 500:'#2f5d3a', 600:'#234629', 700:'#172f1b', 800:'#0c1a0e' },
+          rust:   { 400:'#c0573b', 500:'#a8472b', 600:'#8a3923', 700:'#6e2c1a' },
+          cream:  { DEFAULT:'#f5f1e8', dark:'#e8dfc8' }
+        },
+        fontFamily: { serif:['Fraunces','serif'], sans:['Inter','ui-sans-serif','system-ui'] }
+      } }
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; background: #f5f1e8; color: #172f1b; }
+    h1,h2,h3,h4 { font-family: 'Fraunces', serif; letter-spacing: -0.02em; }
+    .display { font-variation-settings: "opsz" 144; }
+    .grain { background-image: radial-gradient(rgba(74,55,25,0.05) 1px, transparent 1px), radial-gradient(rgba(74,55,25,0.03) 1px, transparent 1px); background-size: 24px 24px, 16px 16px; background-position: 0 0, 8px 8px; }
+    .ring-soil { box-shadow: 0 1px 0 0 rgba(74,55,25,0.08), 0 12px 32px -10px rgba(23,47,27,0.22); }
+    .reveal { transition: opacity .8s ease-out, transform .8s ease-out; }
+    .reveal.in { opacity: 1; transform: translateY(0); }
+    .underline-grow { background-image: linear-gradient(currentColor, currentColor); background-size: 0 1.5px; background-repeat: no-repeat; background-position: 0 100%; transition: background-size .4s ease; }
+    .underline-grow:hover { background-size: 100% 1.5px; }
+    .tag { font-size: 10px; letter-spacing: .12em; text-transform: uppercase; }
+    .prose-ge p { margin-bottom: 1.1rem; line-height: 1.75; }
+    .prose-ge table { width: 100%; border-collapse: collapse; font-size: .875rem; }
+    .prose-ge th { text-align: left; font-weight: 600; color: #234629; border-bottom: 2px solid #e8dfc8; padding: .6rem .75rem; }
+    .prose-ge td { border-bottom: 1px solid #f5f1e8; padding: .6rem .75rem; vertical-align: top; }
+    .scroll-x { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  </style>
+  <meta property="og:title" content="That Seed Will Not Give You That Fruit">
+  <meta property="og:description" content="Which tropical crops come true from seed and which need grafting, four things temperate manuals get wrong in the tropics, a full air-layering protocol, and why no seed bank exists for cacao or avocado.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://growessential.com/kb/propagation">
+  <meta property="og:image" content="https://growessential.com/assets/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="GrowEssential — Heal the soil. Grow the rest.">
+  <meta property="og:site_name" content="GrowEssential">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="That Seed Will Not Give You That Fruit">
+  <meta name="twitter:description" content="Which tropical crops come true from seed and which need grafting, four things temperate manuals get wrong in the tropics, a full air-layering protocol, and why no seed bank exists for cacao or avocado.">
+  <meta name="twitter:image" content="https://growessential.com/assets/og.jpg">
+</head>
+<body class="antialiased">
+
+<nav class="fixed top-0 left-0 right-0 z-50 bg-cream/85 backdrop-blur-md border-b border-soil-200">
+  <div class="max-w-7xl mx-auto px-5 py-4 flex items-center justify-between">
+    <a href="/" class="flex items-center gap-2.5 text-leaf-700 font-serif text-xl font-semibold">
+      <span class="inline-block w-2.5 h-2.5 rounded-full bg-leaf-500"></span>GrowEssential
+    </a>
+    <button id="navToggle" class="md:hidden text-leaf-700 text-2xl" aria-label="Open menu">☰</button>
+    <div class="hidden md:flex items-center gap-8 text-sm text-leaf-700">
+      <a href="/about.html" class="underline-grow">About</a>
+      <a href="/food-forest-design.html" class="underline-grow">Design</a>
+      <a href="/land-audit.html" class="underline-grow">Land Audit</a>
+      <a href="/knowledge-base.html" class="underline-grow text-leaf-500">Knowledge</a>
+      <a href="/services.html" class="underline-grow">Services</a>
+      <a href="/contact.html" class="underline-grow">Contact</a>
+      <div class="inline-flex items-center gap-1.5"><span aria-hidden="true" class="text-leaf-500 text-sm">🌐</span><button data-lang-toggle role="switch" aria-checked="false" aria-label="Language / Idioma" class="relative inline-flex items-center h-7 w-16 rounded-full bg-soil-200 border border-soil-300 text-[10px] font-bold tracking-wide"><span data-seg="en" class="relative z-10 flex-1 text-center transition-colors text-cream">EN</span><span data-seg="es" class="relative z-10 flex-1 text-center transition-colors text-soil-500">ES</span><span data-knob class="absolute top-0.5 left-0.5 h-6 w-[30px] rounded-full bg-leaf-500 shadow transition-transform duration-200"></span></button></div>
+      <a href="https://calendly.com/seamlessflow-ai/30-minute-meeting" target="_blank" rel="noopener" class="bg-leaf-500 hover:bg-leaf-600 text-cream px-5 py-2.5 rounded-full font-medium transition shadow-md shadow-leaf-500/20">Book a Call</a>
+    </div>
+  </div>
+  <div id="mobileNav" class="hidden md:hidden border-t border-soil-200 bg-cream">
+    <div class="max-w-7xl mx-auto px-5 py-3 flex flex-col gap-3 text-leaf-700">
+      <a href="/about.html" class="py-2 border-b border-soil-100">About</a>
+      <a href="/food-forest-design.html" class="py-2 border-b border-soil-100">Design</a>
+      <a href="/land-audit.html" class="py-2 border-b border-soil-100">Land Audit</a>
+      <a href="/knowledge-base.html" class="py-2 border-b border-soil-100 text-leaf-500">Knowledge</a>
+      <a href="/services.html" class="py-2 border-b border-soil-100">Services</a>
+      <a href="/contact.html" class="py-2 border-b border-soil-100">Contact</a>
+      <div class="flex items-center justify-between py-2"><span class="flex items-center gap-2 text-leaf-700"><span aria-hidden="true" class="text-leaf-500">🌐</span>Idioma / Language</span><button data-lang-toggle role="switch" aria-checked="false" aria-label="Language / Idioma" class="relative inline-flex items-center h-8 w-20 rounded-full bg-soil-200 border border-soil-300 text-xs font-bold"><span data-seg="en" class="relative z-10 flex-1 text-center transition-colors text-cream">EN</span><span data-seg="es" class="relative z-10 flex-1 text-center transition-colors text-soil-500">ES</span><span data-knob class="absolute top-0.5 left-0.5 h-7 w-[38px] rounded-full bg-leaf-500 shadow transition-transform duration-200"></span></button></div>
+    </div>
+  </div>
+</nav>
+
+<div class="max-w-4xl mx-auto px-5 pt-28 md:pt-36">
+  <a href="/knowledge-base.html" class="text-sm text-leaf-600 hover:text-leaf-500 underline-grow">&larr; Knowledge Base</a>
+</div>
+
+<header class="relative grain pt-8 pb-14 md:pt-10 md:pb-20">
+  <div class="max-w-4xl mx-auto px-5">
+    <div class="tag text-leaf-500 mb-6">Knowledge Base &middot; Propagation</div>
+    <h1 class="display font-serif font-medium text-leaf-700 text-4xl sm:text-5xl md:text-6xl leading-[1.0] mb-7">
+      That seed will not<br><span class="italic text-rust-500">give you that fruit.</span>
+    </h1>
+    <p class="text-xl text-soil-700 leading-relaxed max-w-2xl">Almost nothing worth selling comes true from seed. Avocado, cacao, guava, mamey, sapodilla, lychee, longan and most mangos have to be propagated vegetatively &mdash; and the tropical rules for doing it contradict nearly every temperate manual you'll find.</p>
+  </div>
+</header>
+
+<section class="max-w-4xl mx-auto px-5 pb-16 prose-ge text-soil-700">
+
+  <h2 class="font-serif text-3xl text-leaf-700 mb-5 mt-4">The genetic question comes first</h2>
+  <p>Before you pick a technique, answer one question: does this crop reproduce itself faithfully from seed?</p>
+  <p>Almost all tropical fruit trees are highly heterozygous outcrossers. A seed is a lottery ticket, not a copy. Plant a seed from the best mango you ever ate and you will get a tree &mdash; just not that mango.</p>
+  <p>There are two real exceptions. Some citrus and some mango cultivars produce embryos from maternal tissue rather than from fertilisation, so those seedlings genuinely are clones of the mother. And banana, plantain and most breadfruit have no viable seed at all, which settles the question a different way.</p>
+
+  <div class="bg-leaf-50 border border-leaf-200 rounded-2xl p-6 my-9 not-prose">
+    <div class="tag text-leaf-600 mb-3">The trap that catches Caribbean nurseries</div>
+    <p class="text-sm text-soil-700 leading-relaxed mb-3">"Polyembryonic mango comes true from seed" is half true, and it is the most common propagation error in smallholder nurseries across the region. An isozyme study of 1,200 open-pollinated 'Turpentine' seedlings found <strong>28% were off-types</strong> when taken at random from the nursery bed &mdash; and <strong>54%</strong> when the seed had produced only a single shoot.</p>
+    <p class="text-sm text-soil-700 leading-relaxed">Two free rules fall straight out of that: <strong>discard any seedling from a seed that produced only one shoot</strong>, and <strong>rogue by eye</strong> &mdash; visual selection cuts off-types from 28% down to 10%, and costs nothing but attention. Which mother cultivar you collect from matters enormously too: measured off-type rates run from 0% on some cultivars to 64% on others.</p>
+  </div>
+
+  <h2 class="font-serif text-3xl text-leaf-700 mb-5 mt-12">What each crop actually needs</h2>
+  <div class="scroll-x my-7">
+    <table>
+      <thead><tr><th>Crop</th><th>True from seed?</th><th>Method that works</th><th>Years to bear</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Avocado</strong></td><td>No</td><td>Cleft or side-veneer graft</td><td>3&ndash;4 grafted</td></tr>
+        <tr><td><strong>Cacao</strong></td><td>No &mdash; self-incompatible</td><td>Hybrid seed garden, or wedge graft</td><td>Clones bear early</td></tr>
+        <tr><td><strong>Mango</strong> (Tommy Atkins, Kent, Keitt, Haden, Julie)</td><td>No</td><td>Veneer graft or chip bud</td><td>3&ndash;5 grafted</td></tr>
+        <tr><td><strong>Mango</strong>, polyembryonic types</td><td>Partly &mdash; must rogue</td><td>Seed for <em>rootstock only</em>; graft the scion</td><td>6 from seed</td></tr>
+        <tr><td><strong>Citrus rootstocks</strong></td><td>Yes, mostly clonal</td><td>Seed, then rogue off-types</td><td>&mdash;</td></tr>
+        <tr><td><strong>Citrus scions</strong>; pummelo, Clementine, citron</td><td>No</td><td>T-bud or chip bud</td><td>&mdash;</td></tr>
+        <tr><td><strong>Guava</strong></td><td>No</td><td>Air layering primarily</td><td>3&ndash;4 layered vs 3&ndash;8 seed</td></tr>
+        <tr><td><strong>Lychee</strong></td><td>No</td><td>Air layering</td><td>3&ndash;5 layered vs 10+ seed</td></tr>
+        <tr><td><strong>Longan</strong></td><td>No</td><td>Air layering</td><td>2&ndash;3 layered</td></tr>
+        <tr><td><strong>Sapodilla</strong></td><td>No &mdash; "seeds should not be used"</td><td>Side veneer or cleft graft</td><td>2&ndash;4 grafted vs 6&ndash;7+ seed</td></tr>
+        <tr><td><strong>Mamey sapote</strong></td><td>No</td><td>Modified veneer or cleft graft</td><td>7+ from seed</td></tr>
+        <tr><td><strong>Soursop / guan&aacute;bana</strong></td><td>Variable but usable</td><td>Seed acceptable; graft for named types</td><td>3&ndash;5</td></tr>
+        <tr><td><strong>Coconut</strong>, tall</td><td>No &mdash; cross-pollinating</td><td>Seednut from selected mothers</td><td>5 to flower</td></tr>
+        <tr><td><strong>Breadfruit</strong></td><td>Mostly seedless</td><td>Root cuttings or root shoots</td><td>Air layer &rarr; fruit in 3&ndash;4</td></tr>
+        <tr><td><strong>Banana / plantain</strong></td><td>No seed at all</td><td>Sword suckers, corm bits, tissue culture</td><td>&mdash;</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 class="font-serif text-3xl text-leaf-700 mb-5 mt-12">Four things the temperate manuals get wrong here</h2>
+
+  <div class="space-y-5 my-8 not-prose">
+    <div class="bg-cream border border-soil-200 rounded-2xl p-6">
+      <div class="font-serif text-xl text-leaf-700 mb-2">1. Cleft grafting beats whip-and-tongue</div>
+      <p class="text-sm text-soil-700 leading-relaxed">A twelve-month mango trial found cleft grafting averaged <strong>78.9% take against 51.7%</strong> for whip-and-tongue, and cleft was far less sensitive to timing. Whip-and-tongue is a temperate orchard technique and it underperforms in the tropics.</p>
+    </div>
+    <div class="bg-cream border border-soil-200 rounded-2xl p-6">
+      <div class="font-serif text-xl text-leaf-700 mb-2">2. The wet season can be the best grafting window</div>
+      <p class="text-sm text-soil-700 leading-relaxed">A mango veneer trial recorded <strong>81.1% take on 15 July</strong> and its worst result, 41.3%, on 15 October &mdash; the authors crediting July's high temperature and high humidity. Everything a temperate book says about dormant-season grafting is irrelevant here. The trigger is the flush cycle and bark slip, not the calendar.</p>
+    </div>
+    <div class="bg-cream border border-soil-200 rounded-2xl p-6">
+      <div class="font-serif text-xl text-leaf-700 mb-2">3. On wet ground, put the union high</div>
+      <p class="text-sm text-soil-700 leading-relaxed">Where Phytophthora, heavy soil, or high rainfall and humidity are in play, graft <strong>30&ndash;45 cm above the ground</strong>. This directly contradicts the rare-fruit-club advice to bury the union and encourage the scion to root. In the Dominican Republic, graft high.</p>
+    </div>
+    <div class="bg-cream border border-soil-200 rounded-2xl p-6">
+      <div class="font-serif text-xl text-leaf-700 mb-2">4. Air layering trades a taproot for speed</div>
+      <p class="text-sm text-soil-700 leading-relaxed">An air-layered plant has <strong>no taproot and blows over more easily in strong wind</strong>. Grafting onto seedling rootstock gives real anchorage where hurricanes are a fact of life. Layer lychee, longan and guava, where it's the established method. Graft anything that has to stand for thirty years on an exposed site.</p>
+    </div>
+  </div>
+
+  <h2 class="font-serif text-3xl text-leaf-700 mb-5 mt-12">Air layering, done properly</h2>
+  <p>Air layering &mdash; marcotting, <em>acodo a&eacute;reo</em> &mdash; roots a branch while it's still attached to and fed by the mother tree. No rootstock nursery, no grafting skill, and the resulting plant is genetically identical root and shoot. In the humid tropics it isn't a hobbyist technique; it's the commercial standard for lychee, longan, star apple and wax apple, and the primary method for guava.</p>
+
+  <ol class="space-y-4 my-8 not-prose">
+    <li class="flex gap-4"><span class="font-serif text-2xl text-leaf-400 font-light leading-none shrink-0">1</span><div><strong class="text-leaf-700">Pick the branch.</strong> <span class="text-soil-700">Pencil-thick or better, four to six months old, smooth bark, 45&ndash;60 cm back from the shoot tip, just below a node. Sun-exposed peripheral branches root better than shaded ones.</span></div></li>
+    <li class="flex gap-4"><span class="font-serif text-2xl text-leaf-400 font-light leading-none shrink-0">2</span><div><strong class="text-leaf-700">Ring it, and scrape the cambium.</strong> <span class="text-soil-700">Remove a 2&ndash;3 cm ring of bark, then scrape the slippery cambium layer away completely. <em>This is the step amateurs skip and it is the step that decides the outcome</em> &mdash; if any cambium bridges the ring, the branch simply heals across and no roots ever form.</span></div></li>
+    <li class="flex gap-4"><span class="font-serif text-2xl text-leaf-400 font-light leading-none shrink-0">3</span><div><strong class="text-leaf-700">On lychee and longan, wait.</strong> <span class="text-soil-700">Leave the ring exposed for several weeks until callus starts forming on the tip side. Wrapping too soon after ringing is a common cause of failure &mdash; which is the opposite of what most guides tell you.</span></div></li>
+    <li class="flex gap-4"><span class="font-serif text-2xl text-leaf-400 font-light leading-none shrink-0">4</span><div><strong class="text-leaf-700">Pack with sphagnum.</strong> <span class="text-soil-700">A layer roughly 2.5 cm thick and 10 cm long, moist but not wet. A controlled guava trial found sphagnum outperformed cocopeat, and black polythene outperformed white &mdash; the best treatment reaching <strong>85.3% rooting</strong>. Coco coir is the locally available second best; it is not equivalent, and we'd rather say so.</span></div></li>
+    <li class="flex gap-4"><span class="font-serif text-2xl text-leaf-400 font-light leading-none shrink-0">5</span><div><strong class="text-leaf-700">Wrap tight, tie both ends, then block the light.</strong> <span class="text-soil-700">Foil over the outside, or black plastic. Roots don't want light, and under Dominican sun a clear wrap becomes an oven. Tape it so rain can't get in.</span></div></li>
+    <li class="flex gap-4"><span class="font-serif text-2xl text-leaf-400 font-light leading-none shrink-0">6</span><div><strong class="text-leaf-700">Wait one to three months.</strong> <span class="text-soil-700">Guava detaches around 60 days; lychee runs 2&ndash;4 months; longan 10&ndash;12 weeks. Check at three to four weeks to see where you are.</span></div></li>
+  </ol>
+
+  <p><strong class="text-leaf-700">Rooting hormone helps but isn't required.</strong> The guava trial found IBA at 6,000 ppm gave the best result, applied to the upper cut edge of the ring only &mdash; but two independent extension sources describe auxin on lychee and longan as beneficial and not essential. A smallholder without IBA can still run this protocol successfully.</p>
+  <p class="text-sm text-soil-500">More layers are lost after severance than during rooting. A fresh layer has a small brittle root system holding up a full canopy &mdash; reduce the leaf area, keep it shaded and humid, and don't rush it into the field.</p>
+
+  <h2 class="font-serif text-3xl text-leaf-700 mb-5 mt-12">Why this is conservation, not just horticulture</h2>
+  <p>Here is the fact that reframes everything above. The crops that matter in this region have <strong>recalcitrant seed</strong> &mdash; cacao, avocado, mango, coconut, mamey and lychee seed cannot be dried or frozen. Mamey sapote seed loses viability in seven to fourteen days with no effective storage method at all. Breadfruit seed dies within a few weeks.</p>
+  <p>Which means <strong>there is no seed bank option for these species.</strong> Not "we haven't built one yet" &mdash; the technology does not exist. Conservation has to be living trees standing in a field. In-field preservation isn't a romantic idea; it's the only strategy available.</p>
+  <p>And on Hispaniola, those field collections sit in a hurricane corridor. A single collection is one Category 4 landfall away from extinction, so any serious preservation plan has to be built around duplication across sites rather than one beautiful orchard.</p>
+
+  <div class="border-l-2 border-leaf-300 pl-6 my-9">
+    <p class="text-soil-700 leading-relaxed mb-0">There's a quiet example of what's at stake. Molecular work by IDIAF found that several avocado accessions believed to be Dominican <em>criollos</em> were actually Semil 34 &mdash; a Puerto Rican clonal selection that now covers around 64% of Dominican planted avocado area. The "native" germplasm was being replaced by one clone, and nobody noticed until a laboratory said so.</p>
+  </div>
+
+  <h2 class="font-serif text-3xl text-leaf-700 mb-5 mt-12">Clean budwood is a discipline</h2>
+  <p>Avocado sunblotch viroid moves by infected budwood, rootstock seedlings, natural root grafts, contaminated tools and pollen. Critically, <strong>nearly all cuttings and seed taken from symptomless carrier trees are infected.</strong> A tree can look perfect and still be the source.</p>
+  <p>California runs a registration programme that indexes budwood source trees for it. Florida has no equivalent industry certification, and neither does the Dominican Republic. Sanitising tools between trees and knowing the status of your mother trees is not fussiness &mdash; it's the difference between multiplying a cultivar and multiplying a pathogen.</p>
+
+  <p class="text-sm text-soil-500 mt-10 pt-6 border-t border-soil-200">Sources: UF/IFAS tropical fruit publications, CTAHR (University of Hawai&#699;i), <em>HortScience</em>, <em>Cogent Food &amp; Agriculture</em>, <em>Plant Archives</em>, FAO, NTBG Breadfruit Institute, UC IPM, and IDIAF/FONTAGRO. Trial figures are quoted with their crop and context because a take rate from one species and season does not transfer cleanly to another.</p>
+
+</section>
+
+<section class="max-w-4xl mx-auto px-5 py-16">
+  <div class="bg-leaf-800 text-cream rounded-3xl p-8 md:p-12 grain">
+    <h2 class="font-serif text-3xl md:text-4xl mb-4">Want this applied to your actual land?</h2>
+    <p class="text-cream/85 leading-relaxed mb-7 max-w-2xl">The free land audit takes your parcel — soil, water, sun, slope, climate — and comes back with what to plant, what to avoid, and the three moves worth making first. Three to five pages, five business days, no cost.</p>
+    <div class="flex flex-col sm:flex-row gap-3">
+      <a href="/land-audit.html" class="bg-cream text-leaf-800 hover:bg-cream-dark px-7 py-4 rounded-full font-semibold text-center transition">Start the Free Land Audit</a>
+      <a href="https://calendly.com/seamlessflow-ai/30-minute-meeting" target="_blank" rel="noopener" class="border border-cream/30 hover:border-cream/60 px-7 py-4 rounded-full font-semibold text-center transition">Book a 30-min Call</a>
+    </div>
+  </div>
+</section>
+
+<footer class="bg-leaf-800 text-cream/80">
+  <div class="max-w-7xl mx-auto px-5 py-16 grid md:grid-cols-12 gap-10 text-sm">
+    <div class="md:col-span-5">
+      <a href="/" class="flex items-center gap-2.5 text-cream font-serif text-2xl font-semibold mb-4">
+        <span class="inline-block w-3 h-3 rounded-full bg-leaf-400"></span>GrowEssential
+      </a>
+      <p class="text-cream/60 max-w-md leading-relaxed">Soil-first regenerative agriculture, food forest design, and consulting. Working from the United States; exploring across the Dominican Republic.</p>
+    </div>
+    <div class="md:col-span-3">
+      <div class="font-serif text-cream mb-4 text-lg">Site</div>
+      <ul class="space-y-3 text-cream/70">
+        <li><a href="/about.html" class="hover:text-cream underline-grow">About</a></li>
+        <li><a href="/food-forest-design.html" class="hover:text-cream underline-grow">Food Forest Design</a></li>
+        <li><a href="/land-audit.html" class="hover:text-cream underline-grow">Free Land Audit</a></li>
+        <li><a href="/knowledge-base.html" class="hover:text-cream underline-grow">Knowledge Base</a></li>
+        <li><a href="/services.html" class="hover:text-cream underline-grow">Services & Pricing</a></li>
+        <li><a href="/contact.html" class="hover:text-cream underline-grow">Contact</a></li>
+      </ul>
+    </div>
+    <div class="md:col-span-4">
+      <div class="font-serif text-cream mb-4 text-lg">Get in touch</div>
+      <ul class="space-y-3 text-cream/70">
+        <li><a href="mailto:hello@growessential.com" class="hover:text-cream">hello@growessential.com</a></li>
+        <li class="pt-3 text-xs text-cream/40">© 2026 GrowEssential. All rights reserved.</li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<!-- MOBILE STICKY CTA -->
+<div id="stickyCta" class="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-cream/95 backdrop-blur border-t border-soil-200 px-4 py-3 shadow-2xl translate-y-full transition-transform duration-300">
+  <a href="/land-audit.html" class="block bg-leaf-500 hover:bg-leaf-600 text-cream text-center px-5 py-3 rounded-full font-semibold transition">Start the Free Land Audit →</a>
+</div>
+<div class="md:hidden h-20"></div>
+
+<script>
+  document.getElementById('navToggle')?.addEventListener('click', () => document.getElementById('mobileNav').classList.toggle('hidden'));
+  const stickyCta = document.getElementById("stickyCta");
+  const toggleSticky = () => stickyCta?.classList.toggle("translate-y-full", window.scrollY < window.innerHeight * 0.7);
+  window.addEventListener("scroll", toggleSticky, { passive: true });
+  toggleSticky();
+  document.body.classList.add('js-anim');
+  const io = new IntersectionObserver((entries) => entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach((el) => { const r = el.getBoundingClientRect(); if (r.top < window.innerHeight) { el.classList.add('in'); } else { io.observe(el); } });
+</script>
+
+<script src="/assets/es.js"></script>
+<script src="/assets/i18n.js"></script>
+
+</body>
+</html>

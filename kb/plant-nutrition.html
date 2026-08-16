@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#2f5d3a">
+
+  <title>Plant Nutrition Basics — What Your Plant Actually Needs | GrowEssential</title>
+  <meta name="description" content="The 17 essential elements, how to read a deficiency off leaf position, what NPK really tells you, and why pH is the dial that moves everything else. Written for tropical and Caribbean soils.">
+  <link rel="canonical" href="https://growessential.com/kb/plant-nutrition">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700;9..144,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: { extend: {
+        colors: {
+          soil:   { 50:'#faf7f0', 100:'#f5f1e8', 200:'#e8dfc8', 300:'#d4c39e', 400:'#b89a6b', 500:'#8a6b3d', 600:'#6b5028', 700:'#4a3719', 800:'#2d2010' },
+          leaf:   { 50:'#f0f7f1', 100:'#d8ebdc', 200:'#a8d2b1', 300:'#6fad7d', 400:'#458859', 500:'#2f5d3a', 600:'#234629', 700:'#172f1b', 800:'#0c1a0e' },
+          rust:   { 400:'#c0573b', 500:'#a8472b', 600:'#8a3923', 700:'#6e2c1a' },
+          cream:  { DEFAULT:'#f5f1e8', dark:'#e8dfc8' }
+        },
+        fontFamily: { serif:['Fraunces','serif'], sans:['Inter','ui-sans-serif','system-ui'] }
+      } }
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; background: #f5f1e8; color: #172f1b; }
+    h1,h2,h3,h4 { font-family: 'Fraunces', serif; letter-spacing: -0.02em; }
+    .display { font-variation-settings: "opsz" 144; }
+    .grain { background-image: radial-gradient(rgba(74,55,25,0.05) 1px, transparent 1px), radial-gradient(rgba(74,55,25,0.03) 1px, transparent 1px); background-size: 24px 24px, 16px 16px; background-position: 0 0, 8px 8px; }
+    .ring-soil { box-shadow: 0 1px 0 0 rgba(74,55,25,0.08), 0 12px 32px -10px rgba(23,47,27,0.22); }
+    .reveal { transition: opacity .8s ease-out, transform .8s ease-out; }
+    .reveal.in { opacity: 1; transform: translateY(0); }
+    .underline-grow { background-image: linear-gradient(currentColor, currentColor); background-size: 0 1.5px; background-repeat: no-repeat; background-position: 0 100%; transition: background-size .4s ease; }
+    .underline-grow:hover { background-size: 100% 1.5px; }
+    .tag { font-size: 10px; letter-spacing: .12em; text-transform: uppercase; }
+    .prose-ge p { margin-bottom: 1.1rem; line-height: 1.75; }
+    .prose-ge table { width: 100%; border-collapse: collapse; font-size: .875rem; }
+    .prose-ge th { text-align: left; font-weight: 600; color: #234629; border-bottom: 2px solid #e8dfc8; padding: .6rem .75rem; }
+    .prose-ge td { border-bottom: 1px solid #f5f1e8; padding: .6rem .75rem; vertical-align: top; }
+    .scroll-x { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  </style>
+  <meta property="og:title" content="Your Plant Is Mostly Air and Water">
+  <meta property="og:description" content="The 17 essential elements, how to read a deficiency off leaf position, what NPK really tells you, and why pH is the dial that moves everything else. Written for tropical and Caribbean soils.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://growessential.com/kb/plant-nutrition">
+  <meta property="og:image" content="https://growessential.com/assets/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="GrowEssential — Heal the soil. Grow the rest.">
+  <meta property="og:site_name" content="GrowEssential">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Your Plant Is Mostly Air and Water">
+  <meta name="twitter:description" content="The 17 essential elements, how to read a deficiency off leaf position, what NPK really tells you, and why pH is the dial that moves everything else. Written for tropical and Caribbean soils.">
+  <meta name="twitter:image" content="https://growessential.com/assets/og.jpg">
+</head>
+<body class="antialiased">
+
+<nav class="fixed top-0 left-0 right-0 z-50 bg-cream/85 backdrop-blur-md border-b border-soil-200">
+  <div class="max-w-7xl mx-auto px-5 py-4 flex items-center justify-between">
+    <a href="/" class="flex items-center gap-2.5 text-leaf-700 font-serif text-xl font-semibold">
+      <span class="inline-block w-2.5 h-2.5 rounded-full bg-leaf-500"></span>GrowEssential
+    </a>
+    <button id="navToggle" class="md:hidden text-leaf-700 text-2xl" aria-label="Open menu">☰</button>
+    <div class="hidden md:flex items-center gap-8 text-sm text-leaf-700">
+      <a href="/about.html" class="underline-grow">About</a>
+      <a href="/food-forest-design.html" class="underline-grow">Design</a>
+      <a href="/land-audit.html" class="underline-grow">Land Audit</a>
+      <a href="/knowledge-base.html" class="underline-grow text-leaf-500">Knowledge</a>
+      <a href="/services.html" class="underline-grow">Services</a>
+      <a href="/contact.html" class="underline-grow">Contact</a>
+      <div class="inline-flex items-center gap-1.5"><span aria-hidden="true" class="text-leaf-500 text-sm">🌐</span><button data-lang-toggle role="switch" aria-checked="false" aria-label="Language / Idioma" class="relative inline-flex items-center h-7 w-16 rounded-full bg-soil-200 border border-soil-300 text-[10px] font-bold tracking-wide"><span data-seg="en" class="relative z-10 flex-1 text-center transition-colors text-cream">EN</span><span data-seg="es" class="relative z-10 flex-1 text-center transition-colors text-soil-500">ES</span><span data-knob class="absolute top-0.5 left-0.5 h-6 w-[30px] rounded-full bg-leaf-500 shadow transition-transform duration-200"></span></button></div>
+      <a href="https://calendly.com/seamlessflow-ai/30-minute-meeting" target="_blank" rel="noopener" class="bg-leaf-500 hover:bg-leaf-600 text-cream px-5 py-2.5 rounded-full font-medium transition shadow-md shadow-leaf-500/20">Book a Call</a>
+    </div>
+  </div>
+  <div id="mobileNav" class="hidden md:hidden border-t border-soil-200 bg-cream">
+    <div class="max-w-7xl mx-auto px-5 py-3 flex flex-col gap-3 text-leaf-700">
+      <a href="/about.html" class="py-2 border-b border-soil-100">About</a>
+      <a href="/food-forest-design.html" class="py-2 border-b border-soil-100">Design</a>
+      <a href="/land-audit.html" class="py-2 border-b border-soil-100">Land Audit</a>
+      <a href="/knowledge-base.html" class="py-2 border-b border-soil-100 text-leaf-500">Knowledge</a>
+      <a href="/services.html" class="py-2 border-b border-soil-100">Services</a>
+      <a href="/contact.html" class="py-2 border-b border-soil-100">Contact</a>
+      <div class="flex items-center justify-between py-2"><span class="flex items-center gap-2 text-leaf-700"><span aria-hidden="true" class="text-leaf-500">🌐</span>Idioma / Language</span><button data-lang-toggle role="switch" aria-checked="false" aria-label="Language / Idioma" class="relative inline-flex items-center h-8 w-20 rounded-full bg-soil-200 border border-soil-300 text-xs font-bold"><span data-seg="en" class="relative z-10 flex-1 text-center transition-colors text-cream">EN</span><span data-seg="es" class="relative z-10 flex-1 text-center transition-colors text-soil-500">ES</span><span data-knob class="absolute top-0.5 left-0.5 h-7 w-[38px] rounded-full bg-leaf-500 shadow transition-transform duration-200"></span></button></div>
+    </div>
+  </div>
+</nav>
+
+<div class="max-w-4xl mx-auto px-5 pt-28 md:pt-36">
+  <a href="/knowledge-base.html" class="text-sm text-leaf-600 hover:text-leaf-500 underline-grow">&larr; Knowledge Base</a>
+</div>
+
+<header class="relative grain pt-8 pb-14 md:pt-10 md:pb-20">
+  <div class="max-w-4xl mx-auto px-5">
+    <div class="tag text-leaf-500 mb-6">Knowledge Base &middot; Plant nutrition</div>
+    <h1 class="display font-serif font-medium text-leaf-700 text-4xl sm:text-5xl md:text-6xl leading-[1.0] mb-7">
+      Your plant is mostly<br><span class="italic text-rust-500">air and water.</span>
+    </h1>
+    <p class="text-xl text-soil-700 leading-relaxed max-w-2xl">Carbon, hydrogen and oxygen make up roughly 96% of a plant's dry weight, and every gram of it comes from the sky, not the fertilizer bag. Only fourteen mineral elements come out of the soil. Here is what they do, how to spot the one you're missing, and why the number on the bag matters less than you were told.</p>
+  </div>
+</header>
+
+<section class="max-w-4xl mx-auto px-5 pb-16 prose-ge text-soil-700">
+
+  <h2 class="font-serif text-3xl text-leaf-700 mb-5 mt-4">Roots can only drink what's dissolved</h2>
+  <p>Every mineral nutrient enters a root as a specific charged particle floating in soil water — nitrate, potassium, calcium, and so on. If the element is locked inside a rock, bound to a clay particle, or sitting in dry ground, the plant cannot touch it no matter how much of it a lab says is "in" your soil.</p>
+  <p>This is the single most useful idea in soil fertility, and it's why <em>availability</em> beats <em>total content</em> every time. A chemically rich soil can starve a crop. A modest soil with working biology can feed one indefinitely.</p>
+
+  <div class="bg-leaf-50 border border-leaf-200 rounded-2xl p-6 my-9 not-prose">
+    <div class="tag text-leaf-600 mb-3">The short version</div>
+    <ul class="space-y-2.5 text-sm text-soil-700">
+      <li class="flex gap-3"><span class="text-leaf-500 shrink-0">1</span><span>Seventeen elements are essential. Three come from air and water; fourteen come from soil.</span></li>
+      <li class="flex gap-3"><span class="text-leaf-500 shrink-0">2</span><span>Nutrients enter as dissolved ions. Locked up means unavailable, however much is present.</span></li>
+      <li class="flex gap-3"><span class="text-leaf-500 shrink-0">3</span><span>Soil biology is the delivery system — microbes pry nutrients loose, their predators release them at the root.</span></li>
+      <li class="flex gap-3"><span class="text-leaf-500 shrink-0">4</span><span>pH is the master dial. Around 6.0&ndash;7.0 nearly everything is available at once.</span></li>
+      <li class="flex gap-3"><span class="text-leaf-500 shrink-0">5</span><span><em>Where</em> the symptom appears tells you which element is short.</span></li>
+    </ul>
+  </div>
+
+  <h2 class="font-serif text-3xl text-leaf-700 mb-5 mt-12">The three that build the plant</h2>
+  <p>Carbon, hydrogen and oxygen are the backbone of every sugar, starch, protein and cell wall a plant makes. Carbon arrives as CO&#8322; through the leaves. Hydrogen and oxygen arrive as water. Together they are about 95&ndash;96% of the plant's dry weight, and <strong class="text-leaf-700">no fertilizer on Earth supplies any of them.</strong> Sunlight, air and water do.</p>
+  <p>Which reframes the whole conversation. You are mostly managing light, water and air. The minerals are a thin, important sliver on top.</p>
+
+  <h2 class="font-serif text-3xl text-leaf-700 mb-5 mt-12">NPK, explained without the marketing</h2>
+  <p>The three numbers on a bag — say <strong>10-5-8</strong> — are percentages by weight, always in the same order:</p>
+  <div class="grid sm:grid-cols-3 gap-4 my-8 not-prose">
+    <div class="bg-cream border border-soil-200 rounded-2xl p-5">
+      <div class="font-serif text-2xl text-leaf-700 mb-1">N &mdash; Nitrogen</div>
+      <p class="text-sm text-soil-700 leading-relaxed">Leaves and green growth. Builds proteins, enzymes, and the chlorophyll molecule itself. Think <em>up</em>.</p>
+    </div>
+    <div class="bg-cream border border-soil-200 rounded-2xl p-5">
+      <div class="font-serif text-2xl text-leaf-700 mb-1">P &mdash; Phosphorus</div>
+      <p class="text-sm text-soil-700 leading-relaxed">Roots, flowers, fruit, seed. The energy currency of the cell. Think <em>down and reproduce</em>.</p>
+    </div>
+    <div class="bg-cream border border-soil-200 rounded-2xl p-5">
+      <div class="font-serif text-2xl text-leaf-700 mb-1">K &mdash; Potassium</div>
+      <p class="text-sm text-soil-700 leading-relaxed">Water regulation, fruit quality, stress and disease resistance. Think <em>all-round health</em>.</p>
+    </div>
+  </div>
+  <p>A 50 lb bag of 10-5-8 holds 5 lb of nitrogen. The rest of the bag is carrier — and in a good organic product, that "filler" is the organic matter and living biology doing most of the real work.</p>
+  <p><strong class="text-leaf-700">The catch nobody prints on the bag:</strong> NPK tells you nothing about biology, micronutrients, organic matter, or whether any of it is actually available. A vermicompost testing at 1-1-1 routinely outperforms a 10-10-10 salt, because it feeds the system that keeps supplying nutrients all season instead of handing over one soluble hit.</p>
+
+  <h2 class="font-serif text-3xl text-leaf-700 mb-5 mt-12">pH is the master dial</h2>
+  <p>Soil pH barely changes how much of a nutrient is present. It massively changes how much a root can reach.</p>
+  <ul class="space-y-2.5 my-6">
+    <li class="flex gap-3"><span class="text-leaf-500 shrink-0">&bull;</span><span>Nitrogen, phosphorus, potassium, sulfur, calcium and magnesium are most available roughly <strong>pH 6.0&ndash;7.5</strong>.</span></li>
+    <li class="flex gap-3"><span class="text-leaf-500 shrink-0">&bull;</span><span>Phosphorus has the narrowest window of all, about <strong>6.0&ndash;7.0</strong>. Below it, P locks to iron and aluminium. Above it, P locks to calcium.</span></li>
+    <li class="flex gap-3"><span class="text-leaf-500 shrink-0">&bull;</span><span>Iron, manganese, zinc, copper and boron get <em>more</em> available as soil turns acidic, and lock up in alkaline ground.</span></li>
+    <li class="flex gap-3"><span class="text-leaf-500 shrink-0">&bull;</span><span>Molybdenum is the odd one out — more available in alkaline soil, locked in acid.</span></li>
+    <li class="flex gap-3"><span class="text-leaf-500 shrink-0">&bull;</span><span>Below about pH 5.5, aluminium and manganese turn <strong>toxic</strong> and your nitrogen-fixing microbes slow right down.</span></li>
+  </ul>
+  <p>That overlap around 6.0&ndash;7.0 is why it's called the sweet spot: it's where the most nutrients are simultaneously available and where soil bacteria and earthworms are happiest. A great many "deficiencies" are really a pH problem. Fix the pH and the locked nutrient releases without you adding a thing.</p>
+
+  <div class="bg-soil-50 border border-soil-200 rounded-2xl p-6 my-9 not-prose">
+    <div class="tag text-leaf-600 mb-3">If you're growing in the Caribbean</div>
+    <p class="text-sm text-soil-700 leading-relaxed">Highly weathered tropical soils and the acid clays west of Santo Domingo trend acidic — expect phosphorus locked up by iron and aluminium, and watch for aluminium or manganese toxicity. The limestone-derived soils along much of the south coast trend alkaline — expect iron, manganese, zinc and phosphorus lockup instead, showing as pale new growth. Match the fix to the direction. Raising organic matter buffers both extremes and is the safest lever either way.</p>
+  </div>
+
+  <h2 class="font-serif text-3xl text-leaf-700 mb-5 mt-12">CEC: your soil's battery</h2>
+  <p>Clay and organic matter carry a negative charge, so they hold onto positively charged nutrients like a magnet — keeping them from washing away while still handing them to roots on demand. Cation exchange capacity is simply the size of that battery.</p>
+  <div class="scroll-x my-7">
+    <table>
+      <thead><tr><th>Soil</th><th>CEC (meq/100g)</th><th>What it means for you</th></tr></thead>
+      <tbody>
+        <tr><td>Sand</td><td>3&ndash;5</td><td>Small battery. Nutrients leach fast — feed little and often.</td></tr>
+        <tr><td>Loam</td><td>10&ndash;20</td><td>Comfortable middle ground.</td></tr>
+        <tr><td>Clay</td><td>30&ndash;40</td><td>Big battery. Holds a lot, buffers pH, hard to leach.</td></tr>
+        <tr><td>Organic / muck</td><td>50&ndash;100</td><td>Largest of all — this is what organic matter buys you.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>You cannot change your sand-to-clay ratio. You <em>can</em> raise organic matter, and that raises CEC. Every percentage point of organic matter you build adds holding capacity, buffers pH, and cuts leaching. It's the whole regenerative proposition in one measurement.</p>
+  <p>One caveat worth knowing: nitrate, sulfate, phosphate and borate carry a <em>negative</em> charge, so the CEC doesn't hold them at all. That's exactly why nitrogen and boron wash out of sandy ground under heavy rain.</p>
+
+  <h2 class="font-serif text-3xl text-leaf-700 mb-5 mt-12">Reading a deficiency off the leaf</h2>
+  <p>Start with <strong>location</strong>, not colour. Mobile nutrients get scavenged out of old leaves to feed new growth, so they show up on the <strong>oldest</strong> leaves first. Immobile nutrients can't move once placed, so shortage shows on <strong>new</strong> growth first. That one distinction cuts the possibilities in half before you've looked at a single symptom.</p>
+  <div class="scroll-x my-7">
+    <table>
+      <thead><tr><th>Where it shows</th><th>What you see</th><th>Likely culprit</th></tr></thead>
+      <tbody>
+        <tr><td>Older leaves</td><td>Uniform yellowing from the tips, whole plant pale and stunted</td><td><strong>Nitrogen</strong></td></tr>
+        <tr><td>Older leaves</td><td>Purple or reddish tint, dark blue-green, slow and stunted</td><td><strong>Phosphorus</strong></td></tr>
+        <tr><td>Older leaves</td><td>Scorched brown margins, weak stems that lodge</td><td><strong>Potassium</strong></td></tr>
+        <tr><td>Older leaves</td><td>Yellow between green veins, sometimes bronzing red</td><td><strong>Magnesium</strong></td></tr>
+        <tr><td>New leaves</td><td>Uniform yellowing, but on the young growth</td><td><strong>Sulfur</strong></td></tr>
+        <tr><td>Growing tip</td><td>Dead brown tips, cupped distorted young leaves, blossom-end rot</td><td><strong>Calcium</strong></td></tr>
+        <tr><td>New leaves</td><td>Sharp yellow between fine green veins, newest leaves near-white</td><td><strong>Iron</strong></td></tr>
+        <tr><td>New leaves</td><td>Similar to iron but speckled and less sharply defined</td><td><strong>Manganese</strong></td></tr>
+        <tr><td>New leaves</td><td>Small rosetted "little leaf", short internodes, banding at leaf base</td><td><strong>Zinc</strong></td></tr>
+        <tr><td>Growing points</td><td>Growing tip dies, brittle curled leaves, cracked corky stems, lumpy fruit</td><td><strong>Boron</strong></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="text-sm text-soil-500">Look-alikes are common — iron, manganese and zinc all produce interveinal yellowing on new growth, and nitrogen, sulfur and molybdenum all produce general yellowing. Confirm with a soil or tissue test before you amend. Guessing wrong costs you a season.</p>
+
+  <div class="bg-rust-500/10 border border-rust-500/30 rounded-2xl p-6 my-9 not-prose">
+    <div class="tag text-rust-600 mb-3">Two traps worth naming</div>
+    <p class="text-sm text-soil-700 leading-relaxed mb-3"><strong>Blossom-end rot is usually not a calcium shortage.</strong> Calcium moves with the transpiration stream, so it's normally a water and airflow problem wearing a fertility costume. Steady moisture beats more calcium almost every time.</p>
+    <p class="text-sm text-soil-700 leading-relaxed"><strong>Boron has a narrow margin between "not enough" and "toxic."</strong> Too much scorches leaf tips and margins and stunts the plant. It is genuinely easy to over-apply. Dose carefully or not at all.</p>
+  </div>
+
+  <h2 class="font-serif text-3xl text-leaf-700 mb-5 mt-12">Why the biology does the actual work</h2>
+  <p>Here is the whole organic argument in one loop:</p>
+  <ol class="space-y-3 my-7 not-prose">
+    <li class="flex gap-4"><span class="font-serif text-2xl text-leaf-400 font-light leading-none shrink-0">1</span><span class="text-soil-700 leading-relaxed">The plant photosynthesises sugar and deliberately pumps <strong>30&ndash;40% of it out through its roots</strong> — bribing bacteria and fungi to gather in the root zone.</span></li>
+    <li class="flex gap-4"><span class="font-serif text-2xl text-leaf-400 font-light leading-none shrink-0">2</span><span class="text-soil-700 leading-relaxed">Those microbes produce enzymes that break down rock, clay and organic matter, releasing locked-up iron, phosphorus, calcium and potassium into their own bodies. Plants cannot crack parent material themselves.</span></li>
+    <li class="flex gap-4"><span class="font-serif text-2xl text-leaf-400 font-light leading-none shrink-0">3</span><span class="text-soil-700 leading-relaxed">Protozoa and nematodes eat those microbes and excrete the nutrients — plant-available, right at the root.</span></li>
+    <li class="flex gap-4"><span class="font-serif text-2xl text-leaf-400 font-light leading-none shrink-0">4</span><span class="text-soil-700 leading-relaxed">Mycorrhizal fungi thread out into the soil as a root extension, reaching roughly <strong>100&times; more soil volume</strong> for water, phosphorus and zinc than roots manage alone.</span></li>
+  </ol>
+  <p>The punchline from Elaine Ingham's work: cycling needs <em>both</em> the decomposers and their predators present and in balance. Take out either half and the loop stops, however rich the chemistry looks on paper.</p>
+  <p>Which is why soluble salt fertiliser is a long-term losing trade. It hands the plant free nitrate, so the plant stops paying microbes in sugar, so the workforce that builds structure, cycles the other fourteen nutrients and suppresses disease quietly starves. You end up on a treadmill: more salt, less biology, more salt.</p>
+
+  <div class="border-l-2 border-leaf-300 pl-6 my-9">
+    <p class="text-soil-700 leading-relaxed mb-0"><strong class="text-leaf-700">The honest caveat.</strong> Biological cycling is slower to correct an acute deficiency than a soluble salt is. If a crop is genuinely crashing mid-season, a targeted soluble or foliar corrective buys you time while you rebuild the biology underneath. Anyone who tells you biology fixes everything overnight is selling something.</p>
+  </div>
+
+  <h2 class="font-serif text-3xl text-leaf-700 mb-5 mt-12">Where to start</h2>
+  <p>Test before you amend. Fix pH before you chase an element. Build organic matter before you buy an input. And read the leaf position before you read the colour — it will tell you more than any bag ever printed on itself.</p>
+
+  <p class="text-sm text-soil-500 mt-10 pt-6 border-t border-soil-200">Sources: CTAHR (University of Hawai&#699;i tropical extension), MSU Extension, UF/IFAS, Rutgers FS1384, Purdue AY-238, NRCS, and Soil Food Web School. Where the evidence for a practice is thin, we say so on the same page we're selling it from.</p>
+
+</section>
+
+<section class="max-w-4xl mx-auto px-5 py-16">
+  <div class="bg-leaf-800 text-cream rounded-3xl p-8 md:p-12 grain">
+    <h2 class="font-serif text-3xl md:text-4xl mb-4">Want this applied to your actual land?</h2>
+    <p class="text-cream/85 leading-relaxed mb-7 max-w-2xl">The free land audit takes your parcel — soil, water, sun, slope, climate — and comes back with what to plant, what to avoid, and the three moves worth making first. Three to five pages, five business days, no cost.</p>
+    <div class="flex flex-col sm:flex-row gap-3">
+      <a href="/land-audit.html" class="bg-cream text-leaf-800 hover:bg-cream-dark px-7 py-4 rounded-full font-semibold text-center transition">Start the Free Land Audit</a>
+      <a href="https://calendly.com/seamlessflow-ai/30-minute-meeting" target="_blank" rel="noopener" class="border border-cream/30 hover:border-cream/60 px-7 py-4 rounded-full font-semibold text-center transition">Book a 30-min Call</a>
+    </div>
+  </div>
+</section>
+
+<footer class="bg-leaf-800 text-cream/80">
+  <div class="max-w-7xl mx-auto px-5 py-16 grid md:grid-cols-12 gap-10 text-sm">
+    <div class="md:col-span-5">
+      <a href="/" class="flex items-center gap-2.5 text-cream font-serif text-2xl font-semibold mb-4">
+        <span class="inline-block w-3 h-3 rounded-full bg-leaf-400"></span>GrowEssential
+      </a>
+      <p class="text-cream/60 max-w-md leading-relaxed">Soil-first regenerative agriculture, food forest design, and consulting. Working from the United States; exploring across the Dominican Republic.</p>
+    </div>
+    <div class="md:col-span-3">
+      <div class="font-serif text-cream mb-4 text-lg">Site</div>
+      <ul class="space-y-3 text-cream/70">
+        <li><a href="/about.html" class="hover:text-cream underline-grow">About</a></li>
+        <li><a href="/food-forest-design.html" class="hover:text-cream underline-grow">Food Forest Design</a></li>
+        <li><a href="/land-audit.html" class="hover:text-cream underline-grow">Free Land Audit</a></li>
+        <li><a href="/knowledge-base.html" class="hover:text-cream underline-grow">Knowledge Base</a></li>
+        <li><a href="/services.html" class="hover:text-cream underline-grow">Services & Pricing</a></li>
+        <li><a href="/contact.html" class="hover:text-cream underline-grow">Contact</a></li>
+      </ul>
+    </div>
+    <div class="md:col-span-4">
+      <div class="font-serif text-cream mb-4 text-lg">Get in touch</div>
+      <ul class="space-y-3 text-cream/70">
+        <li><a href="mailto:hello@growessential.com" class="hover:text-cream">hello@growessential.com</a></li>
+        <li class="pt-3 text-xs text-cream/40">© 2026 GrowEssential. All rights reserved.</li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<!-- MOBILE STICKY CTA -->
+<div id="stickyCta" class="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-cream/95 backdrop-blur border-t border-soil-200 px-4 py-3 shadow-2xl translate-y-full transition-transform duration-300">
+  <a href="/land-audit.html" class="block bg-leaf-500 hover:bg-leaf-600 text-cream text-center px-5 py-3 rounded-full font-semibold transition">Start the Free Land Audit →</a>
+</div>
+<div class="md:hidden h-20"></div>
+
+<script>
+  document.getElementById('navToggle')?.addEventListener('click', () => document.getElementById('mobileNav').classList.toggle('hidden'));
+  const stickyCta = document.getElementById("stickyCta");
+  const toggleSticky = () => stickyCta?.classList.toggle("translate-y-full", window.scrollY < window.innerHeight * 0.7);
+  window.addEventListener("scroll", toggleSticky, { passive: true });
+  toggleSticky();
+  document.body.classList.add('js-anim');
+  const io = new IntersectionObserver((entries) => entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach((el) => { const r = el.getBoundingClientRect(); if (r.top < window.innerHeight) { el.classList.add('in'); } else { io.observe(el); } });
+</script>
+
+<script src="/assets/es.js"></script>
+<script src="/assets/i18n.js"></script>
+
+</body>
+</html>

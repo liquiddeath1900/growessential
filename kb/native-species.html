@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#2f5d3a">
+
+  <title>Native & Endemic Plants of the Dominican Republic | GrowEssential</title>
+  <meta name="description" content="Hispaniola's endemic flagship species, the natives worth planting, the four documented DR invasives to refuse, and three native trees toxic enough to matter before you clear land.">
+  <link rel="canonical" href="https://growessential.com/kb/native-species">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700;9..144,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: { extend: {
+        colors: {
+          soil:   { 50:'#faf7f0', 100:'#f5f1e8', 200:'#e8dfc8', 300:'#d4c39e', 400:'#b89a6b', 500:'#8a6b3d', 600:'#6b5028', 700:'#4a3719', 800:'#2d2010' },
+          leaf:   { 50:'#f0f7f1', 100:'#d8ebdc', 200:'#a8d2b1', 300:'#6fad7d', 400:'#458859', 500:'#2f5d3a', 600:'#234629', 700:'#172f1b', 800:'#0c1a0e' },
+          rust:   { 400:'#c0573b', 500:'#a8472b', 600:'#8a3923', 700:'#6e2c1a' },
+          cream:  { DEFAULT:'#f5f1e8', dark:'#e8dfc8' }
+        },
+        fontFamily: { serif:['Fraunces','serif'], sans:['Inter','ui-sans-serif','system-ui'] }
+      } }
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; background: #f5f1e8; color: #172f1b; }
+    h1,h2,h3,h4 { font-family: 'Fraunces', serif; letter-spacing: -0.02em; }
+    .display { font-variation-settings: "opsz" 144; }
+    .grain { background-image: radial-gradient(rgba(74,55,25,0.05) 1px, transparent 1px), radial-gradient(rgba(74,55,25,0.03) 1px, transparent 1px); background-size: 24px 24px, 16px 16px; background-position: 0 0, 8px 8px; }
+    .ring-soil { box-shadow: 0 1px 0 0 rgba(74,55,25,0.08), 0 12px 32px -10px rgba(23,47,27,0.22); }
+    .reveal { transition: opacity .8s ease-out, transform .8s ease-out; }
+    .reveal.in { opacity: 1; transform: translateY(0); }
+    .underline-grow { background-image: linear-gradient(currentColor, currentColor); background-size: 0 1.5px; background-repeat: no-repeat; background-position: 0 100%; transition: background-size .4s ease; }
+    .underline-grow:hover { background-size: 100% 1.5px; }
+    .tag { font-size: 10px; letter-spacing: .12em; text-transform: uppercase; }
+    .prose-ge p { margin-bottom: 1.1rem; line-height: 1.75; }
+    .prose-ge table { width: 100%; border-collapse: collapse; font-size: .875rem; }
+    .prose-ge th { text-align: left; font-weight: 600; color: #234629; border-bottom: 2px solid #e8dfc8; padding: .6rem .75rem; }
+    .prose-ge td { border-bottom: 1px solid #f5f1e8; padding: .6rem .75rem; vertical-align: top; }
+    .scroll-x { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  </style>
+  <meta property="og:title" content="Plants That Grow Here and Nowhere Else">
+  <meta property="og:description" content="Hispaniola's endemic flagship species, the natives worth planting, the four documented DR invasives to refuse, and three native trees toxic enough to matter before you clear land.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://growessential.com/kb/native-species">
+  <meta property="og:image" content="https://growessential.com/assets/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="GrowEssential — Heal the soil. Grow the rest.">
+  <meta property="og:site_name" content="GrowEssential">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Plants That Grow Here and Nowhere Else">
+  <meta name="twitter:description" content="Hispaniola's endemic flagship species, the natives worth planting, the four documented DR invasives to refuse, and three native trees toxic enough to matter before you clear land.">
+  <meta name="twitter:image" content="https://growessential.com/assets/og.jpg">
+</head>
+<body class="antialiased">
+
+<nav class="fixed top-0 left-0 right-0 z-50 bg-cream/85 backdrop-blur-md border-b border-soil-200">
+  <div class="max-w-7xl mx-auto px-5 py-4 flex items-center justify-between">
+    <a href="/" class="flex items-center gap-2.5 text-leaf-700 font-serif text-xl font-semibold">
+      <span class="inline-block w-2.5 h-2.5 rounded-full bg-leaf-500"></span>GrowEssential
+    </a>
+    <button id="navToggle" class="md:hidden text-leaf-700 text-2xl" aria-label="Open menu">☰</button>
+    <div class="hidden md:flex items-center gap-8 text-sm text-leaf-700">
+      <a href="/about.html" class="underline-grow">About</a>
+      <a href="/food-forest-design.html" class="underline-grow">Design</a>
+      <a href="/land-audit.html" class="underline-grow">Land Audit</a>
+      <a href="/knowledge-base.html" class="underline-grow text-leaf-500">Knowledge</a>
+      <a href="/services.html" class="underline-grow">Services</a>
+      <a href="/contact.html" class="underline-grow">Contact</a>
+      <div class="inline-flex items-center gap-1.5"><span aria-hidden="true" class="text-leaf-500 text-sm">🌐</span><button data-lang-toggle role="switch" aria-checked="false" aria-label="Language / Idioma" class="relative inline-flex items-center h-7 w-16 rounded-full bg-soil-200 border border-soil-300 text-[10px] font-bold tracking-wide"><span data-seg="en" class="relative z-10 flex-1 text-center transition-colors text-cream">EN</span><span data-seg="es" class="relative z-10 flex-1 text-center transition-colors text-soil-500">ES</span><span data-knob class="absolute top-0.5 left-0.5 h-6 w-[30px] rounded-full bg-leaf-500 shadow transition-transform duration-200"></span></button></div>
+      <a href="https://calendly.com/seamlessflow-ai/30-minute-meeting" target="_blank" rel="noopener" class="bg-leaf-500 hover:bg-leaf-600 text-cream px-5 py-2.5 rounded-full font-medium transition shadow-md shadow-leaf-500/20">Book a Call</a>
+    </div>
+  </div>
+  <div id="mobileNav" class="hidden md:hidden border-t border-soil-200 bg-cream">
+    <div class="max-w-7xl mx-auto px-5 py-3 flex flex-col gap-3 text-leaf-700">
+      <a href="/about.html" class="py-2 border-b border-soil-100">About</a>
+      <a href="/food-forest-design.html" class="py-2 border-b border-soil-100">Design</a>
+      <a href="/land-audit.html" class="py-2 border-b border-soil-100">Land Audit</a>
+      <a href="/knowledge-base.html" class="py-2 border-b border-soil-100 text-leaf-500">Knowledge</a>
+      <a href="/services.html" class="py-2 border-b border-soil-100">Services</a>
+      <a href="/contact.html" class="py-2 border-b border-soil-100">Contact</a>
+      <div class="flex items-center justify-between py-2"><span class="flex items-center gap-2 text-leaf-700"><span aria-hidden="true" class="text-leaf-500">🌐</span>Idioma / Language</span><button data-lang-toggle role="switch" aria-checked="false" aria-label="Language / Idioma" class="relative inline-flex items-center h-8 w-20 rounded-full bg-soil-200 border border-soil-300 text-xs font-bold"><span data-seg="en" class="relative z-10 flex-1 text-center transition-colors text-cream">EN</span><span data-seg="es" class="relative z-10 flex-1 text-center transition-colors text-soil-500">ES</span><span data-knob class="absolute top-0.5 left-0.5 h-7 w-[38px] rounded-full bg-leaf-500 shadow transition-transform duration-200"></span></button></div>
+    </div>
+  </div>
+</nav>
+
+<div class="max-w-4xl mx-auto px-5 pt-28 md:pt-36">
+  <a href="/knowledge-base.html" class="text-sm text-leaf-600 hover:text-leaf-500 underline-grow">&larr; Knowledge Base</a>
+</div>
+
+<header class="relative grain pt-8 pb-14 md:pt-10 md:pb-20">
+  <div class="max-w-4xl mx-auto px-5">
+    <div class="tag text-leaf-500 mb-6">Knowledge Base &middot; Native species</div>
+    <h1 class="display font-serif font-medium text-leaf-700 text-4xl sm:text-5xl md:text-6xl leading-[1.0] mb-7">
+      Plants that grow here<br><span class="italic text-rust-500">and nowhere else.</span>
+    </h1>
+    <p class="text-xl text-soil-700 leading-relaxed max-w-2xl">Hispaniola holds roughly 6,000 endemic plant species &mdash; found on this island and no other place on Earth. It also has its own endemic palm genus, its own pine, and a national flower down to a single wild locality. Here's what's worth planting, what to leave alone, and three natives that can seriously hurt you.</p>
+  </div>
+</header>
+
+<section class="max-w-4xl mx-auto px-5 pb-16 prose-ge text-soil-700">
+
+  <h2 class="font-serif text-3xl text-leaf-700 mb-5 mt-4">"Native" is used far too loosely</h2>
+  <p>Plenty of plants marketed as classic Caribbean species turn out to be introductions. The coconut palm is not native to Hispaniola. Neither is mamey sapote, nor the dooryard grosella. None of them earn native-planting credit, whatever the nursery sign says.</p>
+  <p>Worth separating four things:</p>
+  <div class="grid sm:grid-cols-2 gap-4 my-8 not-prose">
+    <div class="bg-cream border border-soil-200 rounded-2xl p-5">
+      <div class="font-serif text-xl text-leaf-700 mb-1">Endemic</div>
+      <p class="text-sm text-soil-700 leading-relaxed">Found nowhere else on Earth &mdash; either Hispaniola alone, or restricted to the Greater Antilles.</p>
+    </div>
+    <div class="bg-cream border border-soil-200 rounded-2xl p-5">
+      <div class="font-serif text-xl text-leaf-700 mb-1">Native</div>
+      <p class="text-sm text-soil-700 leading-relaxed">Indigenous to the island as part of a wider Neotropical or Caribbean range.</p>
+    </div>
+    <div class="bg-cream border border-soil-200 rounded-2xl p-5">
+      <div class="font-serif text-xl text-leaf-700 mb-1">Naturalized</div>
+      <p class="text-sm text-soil-700 leading-relaxed">Long present, thoroughly at home, but not indigenous. Several "classic Caribbean" plants land here.</p>
+    </div>
+    <div class="bg-cream border border-soil-200 rounded-2xl p-5">
+      <div class="font-serif text-xl text-leaf-700 mb-1">Disputed</div>
+      <p class="text-sm text-soil-700 leading-relaxed">The botanical literature genuinely disagrees. Acerola is one. We flag these rather than pick a side.</p>
+    </div>
+  </div>
+  <p class="text-sm text-soil-500">Context worth holding onto: the Dominican Republic has lost roughly 60% of its native forest cover. Haiti has lost about 97%. Kew calls the island a "treasure chest of tree diversity" and much of that treasure is down to fragments.</p>
+
+  <h2 class="font-serif text-3xl text-leaf-700 mb-5 mt-12">Flagship endemics</h2>
+  <p>If you plant one thing on this list, make it something from it. These exist here and nowhere else.</p>
+
+  <div class="space-y-4 my-8 not-prose">
+    <div class="bg-cream border border-soil-200 rounded-2xl p-6">
+      <div class="flex items-baseline justify-between gap-4 flex-wrap mb-2">
+        <div class="font-serif text-xl text-leaf-700">Rosa de Bayah&iacute;be <span class="text-sm text-soil-500 italic font-sans">Leuenbergeria quisqueyana</span></div>
+        <span class="tag bg-rust-500/15 text-rust-600 border border-rust-500/40 px-2.5 py-1 rounded-full">Critically endangered</span>
+      </div>
+      <p class="text-sm text-soil-700 leading-relaxed">The national flower of the Dominican Republic, and a leaf-bearing cactus &mdash; which is not a thing most people know exists. Known from a <strong>single wild locality</strong> and protected by Law 146-11. Propagation and planting of this species is conservation work, not landscaping.</p>
+    </div>
+    <div class="bg-cream border border-soil-200 rounded-2xl p-6">
+      <div class="flex items-baseline justify-between gap-4 flex-wrap mb-2">
+        <div class="font-serif text-xl text-leaf-700">Latanier / zombie palm <span class="text-sm text-soil-500 italic font-sans">Zombia antillarum</span></div>
+        <span class="tag bg-leaf-700 text-cream px-2.5 py-1 rounded-full">Endemic genus</span>
+      </div>
+      <p class="text-sm text-soil-700 leading-relaxed">Not just an endemic species &mdash; an endemic <em>genus</em>, the island's very own. Spiny fibre "skirt" down the trunk, excellent for erosion control and hedging on dry limestone hillsides. If you want one signature plant for a Dominican native garden, this is the strongest candidate on the island.</p>
+    </div>
+    <div class="bg-cream border border-soil-200 rounded-2xl p-6">
+      <div class="flex items-baseline justify-between gap-4 flex-wrap mb-2">
+        <div class="font-serif text-xl text-leaf-700">Palma real <span class="text-sm text-soil-500 italic font-sans">Roystonea hispaniolana</span></div>
+        <span class="tag bg-leaf-700 text-cream px-2.5 py-1 rounded-full">Endemic</span>
+      </div>
+      <p class="text-sm text-soil-700 leading-relaxed">The royal palm you already know from every Dominican roadside is its own endemic species. Timber, thatch, palm heart, fruit for pigs, and nectar. Common, generous, and a restoration flagship.</p>
+    </div>
+    <div class="bg-cream border border-soil-200 rounded-2xl p-6">
+      <div class="flex items-baseline justify-between gap-4 flex-wrap mb-2">
+        <div class="font-serif text-xl text-leaf-700">Pino criollo <span class="text-sm text-soil-500 italic font-sans">Pinus occidentalis</span></div>
+        <span class="tag bg-leaf-700 text-cream px-2.5 py-1 rounded-full">Endemic</span>
+      </div>
+      <p class="text-sm text-soil-700 leading-relaxed">The only pine on the island, running from 850 m up to over 3,000 m in the Cordillera Central and Sierra de Bahoruco. Heavily exploited. The keystone species for any montane watershed restoration.</p>
+    </div>
+    <div class="bg-cream border border-soil-200 rounded-2xl p-6">
+      <div class="flex items-baseline justify-between gap-4 flex-wrap mb-2">
+        <div class="font-serif text-xl text-leaf-700">The forgotten magnolias <span class="text-sm text-soil-500 italic font-sans">Magnolia pallescens, M. hamorii, M. domingensis, M. ekmanii</span></div>
+        <span class="tag bg-rust-500/15 text-rust-600 border border-rust-500/40 px-2.5 py-1 rounded-full">Threatened</span>
+      </div>
+      <p class="text-sm text-soil-700 leading-relaxed">Hispaniola has its own cloud-forest magnolias, all endemic, all threatened, and almost nobody outside botany knows they're there. Kew calls them the island's "forgotten magnolia forests." High-elevation restoration flagship.</p>
+    </div>
+    <div class="bg-cream border border-soil-200 rounded-2xl p-6">
+      <div class="flex items-baseline justify-between gap-4 flex-wrap mb-2">
+        <div class="font-serif text-xl text-leaf-700">Cacheo de Jaragua <span class="text-sm text-soil-500 italic font-sans">Pseudophoenix ekmanii</span></div>
+        <span class="tag bg-rust-500/15 text-rust-600 border border-rust-500/40 px-2.5 py-1 rounded-full">Critically endangered</span>
+      </div>
+      <p class="text-sm text-soil-700 leading-relaxed">Nearly the entire world population sits inside Jaragua National Park, and trees are still felled to tap the sap for palm wine. A do-not-harvest species by any reasonable reading.</p>
+    </div>
+  </div>
+
+  <p>Beyond those: <em>Catalpa longissima</em> (roble criollo, the "creole oak" of Dominican cacao systems), the whole <em>Coccothrinax</em> guano-palm radiation with sixteen species on this island alone, <em>Bactris plumeriana</em>, <em>Arcoa gonavensis</em> &mdash; a legume genus of exactly one species, found only here &mdash; and <em>Juglans jamaicensis</em>, the endemic Antillean walnut with both fine cabinet timber and edible nuts.</p>
+
+  <h2 class="font-serif text-3xl text-leaf-700 mb-5 mt-12">Natives that earn their keep</h2>
+  <p>Not everything native is a museum piece. Several are straightforwardly useful.</p>
+  <div class="scroll-x my-7">
+    <table>
+      <thead><tr><th>Species</th><th>What it does for you</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Alm&aacute;cigo</strong> <em>Bursera simaruba</em></td><td>Roots straight from a cut stake &mdash; the fastest living fence available. Aromatic resin, bark medicine, quick restoration pioneer.</td></tr>
+        <tr><td><strong>Guama criollo</strong> <em>Inga vera</em></td><td>The genuinely native Antillean <em>Inga</em>. Nitrogen fixer, classic cacao and coffee shade, heavy leaf-litter mulch.</td></tr>
+        <tr><td><strong>Cap&aacute; prieto</strong> <em>Cordia alliodora</em></td><td>Fine straight-grain timber and a major honey source in the same tree.</td></tr>
+        <tr><td><strong>Malagueta</strong> <em>Pimenta racemosa</em></td><td>West Indian bay &mdash; bay rum essential oil, spice, nectar. A marketable native crop.</td></tr>
+        <tr><td><strong>Mabi</strong> <em>Colubrina elliptica</em></td><td>Bark for the traditional fermented mabi drink. Culturally iconic dry-forest tree.</td></tr>
+        <tr><td><strong>Jobo</strong> <em>Spondias mombin</em></td><td>Edible fruit, fodder, nectar &mdash; and roots from stakes, so it doubles as a living fence.</td></tr>
+        <tr><td><strong>Mamey</strong> <em>Mammea americana</em></td><td>A genuine Antillean native with a large edible fruit. Not to be confused with mamey sapote, which is Mesoamerican.</td></tr>
+        <tr><td><strong>Uva de playa</strong> <em>Coccoloba uvifera</em></td><td>Sea grape. Edible fruit, dune stabiliser, salt and wind tolerant &mdash; the foundational coastal species.</td></tr>
+        <tr><td><strong>Tibet</strong> <em>Lysiloma latisiliquum</em></td><td>Nitrogen-fixing dry-forest tree that builds fertility islands on limestone.</td></tr>
+        <tr><td><strong>Jagua</strong> <em>Genipa americana</em></td><td>Edible fruit plus the blue-black body dye used across the region for centuries.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="bg-rust-500/10 border border-rust-500/30 rounded-2xl p-7 my-10 not-prose">
+    <div class="tag text-rust-600 mb-4">&#9760; Three natives that can seriously hurt you</div>
+    <p class="text-sm text-soil-700 leading-relaxed mb-4">Native does not mean safe. Learn to identify these <em>before</em> you clear a parcel &mdash; particularly before anyone with a machete or a burn pile gets near them.</p>
+    <div class="space-y-4">
+      <div>
+        <div class="font-serif text-lg text-rust-600 mb-1">Manzanillo / manchineel &mdash; <em class="font-sans text-sm">Hippomane mancinella</em></div>
+        <p class="text-sm text-soil-700 leading-relaxed">Among the most toxic trees on Earth. The sap blisters skin, the fruit is potentially lethal, and <strong>rain dripping off the leaves will burn you</strong> if you shelter underneath. Never cut it and never burn it &mdash; the smoke can blind. It grows on coastal dunes where it does genuine stabilisation work, so the answer is identification and clearance planning, not eradication.</p>
+      </div>
+      <div>
+        <div class="font-serif text-lg text-rust-600 mb-1">Guao &mdash; <em class="font-sans text-sm">Metopium toxiferum</em></div>
+        <p class="text-sm text-soil-700 leading-relaxed">Carries urushiol, the same compound as poison ivy, and blisters skin the same way. Common in dry forest. This is the one that catches people clearing land who have never been told to look for it.</p>
+      </div>
+      <div>
+        <div class="font-serif text-lg text-rust-600 mb-1">Gu&aacute;yiga &mdash; <em class="font-sans text-sm">Zamia pumila</em></div>
+        <p class="text-sm text-soil-700 leading-relaxed">A native cycad and a genuine Ta&iacute;no heritage plant &mdash; the starch was a staple, but only after an elaborate detoxification process. <strong>Raw, it contains cycasin and is poisonous.</strong> Treat it as heritage and ornamental. It is CITES-listed, as all <em>Zamia</em> are.</p>
+      </div>
+    </div>
+  </div>
+
+  <h2 class="font-serif text-3xl text-leaf-700 mb-5 mt-12">And what not to plant at all</h2>
+  <p>Four species are documented invasives in the Dominican Republic. All four are useful somewhere else, which is exactly how they got here.</p>
+  <ul class="space-y-2.5 my-6">
+    <li class="flex gap-3"><span class="text-rust-500 shrink-0">&#9888;</span><span><strong>Neem</strong> (<em>Azadirachta indica</em>) &mdash; forms dense stands and displaces natives. On Alto Velo it threatens an endemic lizard and nesting boobies. Yes, it's the standard organic insecticide plant. No, you should not plant it here for leaf supply.</span></li>
+    <li class="flex gap-3"><span class="text-rust-500 shrink-0">&#9888;</span><span><strong>Leucaena</strong> (<em>L. leucocephala</em>) &mdash; the nitrogen-fixer every permaculture book recommends, and a serious invader across the Caribbean. Use native legumes instead; there are plenty above.</span></li>
+    <li class="flex gap-3"><span class="text-rust-500 shrink-0">&#9888;</span><span><strong>Wedelia</strong> (<em>Sphagneticola trilobata</em>) &mdash; mat-forming ground cover that smothers the native ground layer.</span></li>
+    <li class="flex gap-3"><span class="text-rust-500 shrink-0">&#9888;</span><span><strong>Calotropis</strong> (<em>C. procera</em>) &mdash; documented invader with toxic latex.</span></li>
+  </ul>
+  <p>Two more worth flagging. <em>Prosopis juliflora</em> (bayahonda) is called one of the world's worst invasive plants; its native status in the Caribbean is genuinely disputed, but it behaves invasively either way &mdash; substitute a native dry-forest legume. And <em>Calophyllum inophyllum</em> is an Indo-Pacific introduction routinely confused with the native <em>C. brasiliense</em>. Same common name, different tree, different answer.</p>
+
+  <h2 class="font-serif text-3xl text-leaf-700 mb-5 mt-12">Where to see the full list</h2>
+  <p>Our <a href="/food-forest-design.html" class="text-leaf-600 underline-grow">species matrix</a> carries 179 species with nativity, strata, mature size, lifecycle and hazard flags, filterable down to natives and endemics only. Sixty-seven are Caribbean natives and nineteen are endemics. Toxic species appear there for field identification and are deliberately excluded from any auto-generated planting plan.</p>
+
+  <p class="text-sm text-soil-500 mt-10 pt-6 border-t border-soil-200">Nativity and conservation status follow Kew's Plants of the World Online, GBIF, the IUCN Red List, NatureServe, the USDA Forest Service's Caribbean silvics work, and BGCI. Where sources genuinely conflict on nativity, we say so rather than pick the convenient answer.</p>
+
+</section>
+
+<section class="max-w-4xl mx-auto px-5 py-16">
+  <div class="bg-leaf-800 text-cream rounded-3xl p-8 md:p-12 grain">
+    <h2 class="font-serif text-3xl md:text-4xl mb-4">Want this applied to your actual land?</h2>
+    <p class="text-cream/85 leading-relaxed mb-7 max-w-2xl">The free land audit takes your parcel — soil, water, sun, slope, climate — and comes back with what to plant, what to avoid, and the three moves worth making first. Three to five pages, five business days, no cost.</p>
+    <div class="flex flex-col sm:flex-row gap-3">
+      <a href="/land-audit.html" class="bg-cream text-leaf-800 hover:bg-cream-dark px-7 py-4 rounded-full font-semibold text-center transition">Start the Free Land Audit</a>
+      <a href="https://calendly.com/seamlessflow-ai/30-minute-meeting" target="_blank" rel="noopener" class="border border-cream/30 hover:border-cream/60 px-7 py-4 rounded-full font-semibold text-center transition">Book a 30-min Call</a>
+    </div>
+  </div>
+</section>
+
+<footer class="bg-leaf-800 text-cream/80">
+  <div class="max-w-7xl mx-auto px-5 py-16 grid md:grid-cols-12 gap-10 text-sm">
+    <div class="md:col-span-5">
+      <a href="/" class="flex items-center gap-2.5 text-cream font-serif text-2xl font-semibold mb-4">
+        <span class="inline-block w-3 h-3 rounded-full bg-leaf-400"></span>GrowEssential
+      </a>
+      <p class="text-cream/60 max-w-md leading-relaxed">Soil-first regenerative agriculture, food forest design, and consulting. Working from the United States; exploring across the Dominican Republic.</p>
+    </div>
+    <div class="md:col-span-3">
+      <div class="font-serif text-cream mb-4 text-lg">Site</div>
+      <ul class="space-y-3 text-cream/70">
+        <li><a href="/about.html" class="hover:text-cream underline-grow">About</a></li>
+        <li><a href="/food-forest-design.html" class="hover:text-cream underline-grow">Food Forest Design</a></li>
+        <li><a href="/land-audit.html" class="hover:text-cream underline-grow">Free Land Audit</a></li>
+        <li><a href="/knowledge-base.html" class="hover:text-cream underline-grow">Knowledge Base</a></li>
+        <li><a href="/services.html" class="hover:text-cream underline-grow">Services & Pricing</a></li>
+        <li><a href="/contact.html" class="hover:text-cream underline-grow">Contact</a></li>
+      </ul>
+    </div>
+    <div class="md:col-span-4">
+      <div class="font-serif text-cream mb-4 text-lg">Get in touch</div>
+      <ul class="space-y-3 text-cream/70">
+        <li><a href="mailto:hello@growessential.com" class="hover:text-cream">hello@growessential.com</a></li>
+        <li class="pt-3 text-xs text-cream/40">© 2026 GrowEssential. All rights reserved.</li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<!-- MOBILE STICKY CTA -->
+<div id="stickyCta" class="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-cream/95 backdrop-blur border-t border-soil-200 px-4 py-3 shadow-2xl translate-y-full transition-transform duration-300">
+  <a href="/land-audit.html" class="block bg-leaf-500 hover:bg-leaf-600 text-cream text-center px-5 py-3 rounded-full font-semibold transition">Start the Free Land Audit →</a>
+</div>
+<div class="md:hidden h-20"></div>
+
+<script>
+  document.getElementById('navToggle')?.addEventListener('click', () => document.getElementById('mobileNav').classList.toggle('hidden'));
+  const stickyCta = document.getElementById("stickyCta");
+  const toggleSticky = () => stickyCta?.classList.toggle("translate-y-full", window.scrollY < window.innerHeight * 0.7);
+  window.addEventListener("scroll", toggleSticky, { passive: true });
+  toggleSticky();
+  document.body.classList.add('js-anim');
+  const io = new IntersectionObserver((entries) => entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach((el) => { const r = el.getBoundingClientRect(); if (r.top < window.innerHeight) { el.classList.add('in'); } else { io.observe(el); } });
+</script>
+
+<script src="/assets/es.js"></script>
+<script src="/assets/i18n.js"></script>
+
+</body>
+</html>

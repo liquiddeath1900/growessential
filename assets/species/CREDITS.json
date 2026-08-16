@@ -1294,5 +1294,418 @@
   "license": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Coccoloba_diversifolia_-_Jacquin.jpg",
   "file": "File:Coccoloba diversifolia - Jacquin.jpg"
+ },
+ "Swietenia mahagoni": {
+  "img": "assets/species/swietenia-mahagoni.webp",
+  "credit": "Krzysztof Ziarnek, Kenraiz",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Swietenia_mahagoni_kz02.jpg",
+  "file": "File:Swietenia mahagoni kz02.jpg"
+ },
+ "Pinus occidentalis": {
+  "img": "assets/species/pinus-occidentalis.webp",
+  "credit": "Ken_Mayer on Flickr",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Pinus_occidentalis_Jarabacoa.jpg",
+  "file": "File:Pinus occidentalis Jarabacoa.jpg"
+ },
+ "Cedrela odorata": {
+  "img": "assets/species/cedrela-odorata.webp",
+  "credit": "Wikimedia Commons",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Cedrela_odorata_foliage.jpg",
+  "file": "File:Cedrela odorata foliage.jpg"
+ },
+ "Catalpa longissima": {
+  "img": "assets/species/catalpa-longissima.webp",
+  "credit": "Scott Zona from Miami, Florida, USA",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Catalpa_longissima.jpg",
+  "file": "File:Catalpa longissima.jpg"
+ },
+ "Guaiacum officinale": {
+  "img": "assets/species/guaiacum-officinale.webp",
+  "credit": "Roger Culos",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Guaiacum_officinale_MHNT.BOT.2009.13.13.jpg",
+  "file": "File:Guaiacum officinale MHNT.BOT.2009.13.13.jpg"
+ },
+ "Guaiacum sanctum": {
+  "img": "assets/species/guaiacum-sanctum.webp",
+  "credit": "Mangostar",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Guaiacum_sanctum.jpg",
+  "file": "File:Guaiacum sanctum.jpg"
+ },
+ "Cordia alliodora": {
+  "img": "assets/species/cordia-alliodora.webp",
+  "credit": "treesftf",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Cordia_alliodora.jpg",
+  "file": "File:Cordia alliodora.jpg"
+ },
+ "Calophyllum brasiliense": {
+  "img": "assets/species/calophyllum-brasiliense.webp",
+  "credit": "Jóse Ribeiro",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Calophyllum_brasiliense_DSC_0221.jpg",
+  "file": "File:Calophyllum brasiliense DSC 0221.jpg"
+ },
+ "Juglans jamaicensis": {
+  "img": "assets/species/juglans-jamaicensis.webp",
+  "credit": "Elbert Little, of the U.S. Department of Agriculture, Forest Service, and others",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Juglans_cinerea_range_map_1.png",
+  "file": "File:Juglans cinerea range map 1.png"
+ },
+ "Guarea guidonia": {
+  "img": "assets/species/guarea-guidonia.webp",
+  "credit": "Me",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Guarea_guidonia_1.JPG",
+  "file": "File:Guarea guidonia 1.JPG"
+ },
+ "Petitia domingensis": {
+  "img": "assets/species/petitia-domingensis.webp",
+  "credit": "Quentin Groom",
+  "license": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Petitia_domingensis_209389649.jpg",
+  "file": "File:Petitia domingensis 209389649.jpg"
+ },
+ "Phyllostylon brasiliense": {
+  "img": "assets/species/phyllostylon-brasiliense.webp",
+  "credit": "Centre de coopération internationale en recherche agronomique pour le développement (France). Programme Bois. Producteur d'un fonds d'archives",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Collection_de_bois_de_la_Xyloth%C3%A8que_du_Cirad._Bois_de_la_Collection_de_r%C3%A9f%C3%A9rence._Phyllostylon_brasiliense_Capan._ex_Benth._%26_Hook.f._-_Famille_des_Ulmac%C3%A9es_(Antilles_fran%C3%A7aises)_-_btv1b101133832.jpg",
+  "file": "File:Collection de bois de la Xylothèque du Cirad. Bois de la Collection de référence. Phyllostylon brasiliense Capan. ex Benth. & Hook.f. - Famille des Ulmacées (Antilles françaises) - btv1b101133832.jpg"
+ },
+ "Ceiba pentandra": {
+  "img": "assets/species/ceiba-pentandra.webp",
+  "credit": "Basile Morin",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Kapok_on_a_branch_of_Ceiba_pentandra_(white_silk-cotton_tree).jpg",
+  "file": "File:Kapok on a branch of Ceiba pentandra (white silk-cotton tree).jpg"
+ },
+ "Bucida buceras": {
+  "img": "assets/species/bucida-buceras.webp",
+  "credit": "Forest &amp; Kim Starr",
+  "license": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Starr_080530-4638_Bucida_buceras.jpg",
+  "file": "File:Starr 080530-4638 Bucida buceras.jpg"
+ },
+ "Manilkara bidentata": {
+  "img": "assets/species/manilkara-bidentata.webp",
+  "credit": "Jean-Pierre Chéreau &amp; Roger Culos",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Manilkara_bidentata_MHNT.BOT.2010.6.32.jpg",
+  "file": "File:Manilkara bidentata MHNT.BOT.2010.6.32.jpg"
+ },
+ "Inga vera": {
+  "img": "assets/species/inga-vera.webp",
+  "credit": "Dick Culbert from Gibsons, B.C., Canada",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Inga_Vera,_flower_of_the_Guabo_tree_(10108387095).jpg",
+  "file": "File:Inga Vera, flower of the Guabo tree (10108387095).jpg"
+ },
+ "Hymenaea courbaril": {
+  "img": "assets/species/hymenaea-courbaril.webp",
+  "credit": "Jean-Pierre Chéreau &amp; Roger Culos",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Hymenaea_courbaril_MHNT.BOT.2010.6.30.jpg",
+  "file": "File:Hymenaea courbaril MHNT.BOT.2010.6.30.jpg"
+ },
+ "Pterocarpus officinalis": {
+  "img": "assets/species/pterocarpus-officinalis.webp",
+  "credit": "Jean-Pierre Chéreau &amp; Roger Culos",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Pterocarpus_officinalis_MHNT.BOT.2010.6.39.jpg",
+  "file": "File:Pterocarpus officinalis MHNT.BOT.2010.6.39.jpg"
+ },
+ "Andira inermis": {
+  "img": "assets/species/andira-inermis.webp",
+  "credit": "S.Pereira-Nunes",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Tree_Picture_of_Andira_Inermis.jpg",
+  "file": "File:Tree Picture of Andira Inermis.jpg"
+ },
+ "Lysiloma latisiliquum": {
+  "img": "assets/species/lysiloma-latisiliquum.webp",
+  "credit": "Forest and Kim Starr",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lysiloma_latisiliquum-leaves_and_seedpods.jpg",
+  "file": "File:Lysiloma latisiliquum-leaves and seedpods.jpg"
+ },
+ "Arcoa gonavensis": {
+  "img": "assets/species/arcoa-gonavensis.webp",
+  "credit": "Solomon203",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Sony_Ericsson_BST-38_with_Arcoa_warranty_20110613.jpg",
+  "file": "File:Sony Ericsson BST-38 with Arcoa warranty 20110613.jpg"
+ },
+ "Mammea americana": {
+  "img": "assets/species/mammea-americana.webp",
+  "credit": "Sven Volkens",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Mammea_americana1.jpg",
+  "file": "File:Mammea americana1.jpg"
+ },
+ "Genipa americana": {
+  "img": "assets/species/genipa-americana.webp",
+  "credit": "Wikimedia Commons",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Geniculata_and_Genipa.jpg",
+  "file": "File:Geniculata and Genipa.jpg"
+ },
+ "Annona glabra": {
+  "img": "assets/species/annona-glabra.webp",
+  "credit": "Filo gèn'",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Annona_glabra_-_Seeds.jpg",
+  "file": "File:Annona glabra - Seeds.jpg"
+ },
+ "Annona montana": {
+  "img": "assets/species/annona-montana.webp",
+  "credit": "Tatiana Gerus from Brisbane, Australia",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Annona_montana.jpg",
+  "file": "File:Annona montana.jpg"
+ },
+ "Spondias mombin": {
+  "img": "assets/species/spondias-mombin.webp",
+  "credit": "Adoscam",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Spondias_mombin_(Fruit)_sur_un_papier_blanc_au_B%C3%A9nin_03.jpg",
+  "file": "File:Spondias mombin (Fruit) sur un papier blanc au Bénin 03.jpg"
+ },
+ "Zamia pumila": {
+  "img": "assets/species/zamia-pumila.webp",
+  "credit": "Wikimedia Commons",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Zamia_pumila.jpg",
+  "file": "File:Zamia pumila.jpg"
+ },
+ "Colubrina elliptica": {
+  "img": "assets/species/colubrina-elliptica.webp",
+  "credit": "Djringer",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Colubrina_elliptica_(Soldierwood)_by_David_Jeffrey_Ringer.jpg",
+  "file": "File:Colubrina elliptica (Soldierwood) by David Jeffrey Ringer.jpg"
+ },
+ "Sideroxylon foetidissimum": {
+  "img": "assets/species/sideroxylon-foetidissimum.webp",
+  "credit": "Photo by David J. Stang",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Sideroxylon_foetidissimum_7zz.jpg",
+  "file": "File:Sideroxylon foetidissimum 7zz.jpg"
+ },
+ "Coccothrinax spissa": {
+  "img": "assets/species/coccothrinax-spissa.webp",
+  "credit": "Daderot",
+  "license": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Coccothrinax_spissa_-_Marie_Selby_Botanical_Gardens_-_Sarasota,_Florida_-_DSC01550.jpg",
+  "file": "File:Coccothrinax spissa - Marie Selby Botanical Gardens - Sarasota, Florida - DSC01550.jpg"
+ },
+ "Sabal domingensis": {
+  "img": "assets/species/sabal-domingensis.webp",
+  "credit": "Photo by David J. Stang",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Sabal_domingensis_4zz.jpg",
+  "file": "File:Sabal domingensis 4zz.jpg"
+ },
+ "Pseudophoenix vinifera": {
+  "img": "assets/species/pseudophoenix-vinifera.webp",
+  "credit": "scott.zona",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Pseudophoenix_vinifera.jpg",
+  "file": "File:Pseudophoenix vinifera.jpg"
+ },
+ "Pseudophoenix ekmanii": {
+  "img": "assets/species/pseudophoenix-ekmanii.webp",
+  "credit": "Photo by David J. Stang",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Pseudophoenix_ekmanii_1zz.jpg",
+  "file": "File:Pseudophoenix ekmanii 1zz.jpg"
+ },
+ "Zombia antillarum": {
+  "img": "assets/species/zombia-antillarum.webp",
+  "credit": "Daderot",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Zombia_antillarum_-_Denver_Botanic_Gardens_-_DSC00947.JPG",
+  "file": "File:Zombia antillarum - Denver Botanic Gardens - DSC00947.JPG"
+ },
+ "Bactris plumeriana": {
+  "img": "assets/species/bactris-plumeriana.webp",
+  "credit": "jasonhernandez74",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Prickly_Palm_(Bactris_plumeriana).jpeg",
+  "file": "File:Prickly Palm (Bactris plumeriana).jpeg"
+ },
+ "Calyptronoma plumeriana": {
+  "img": "assets/species/calyptronoma-plumeriana.webp",
+  "credit": "Photo by David J. Stang",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Calyptronoma_plumeriana_0zz.jpg",
+  "file": "File:Calyptronoma plumeriana 0zz.jpg"
+ },
+ "Bursera simaruba": {
+  "img": "assets/species/bursera-simaruba.webp",
+  "credit": "Krzysztof Ziarnek, Kenraiz",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bursera_simaruba_kz04.jpg",
+  "file": "File:Bursera simaruba kz04.jpg"
+ },
+ "Pimenta racemosa": {
+  "img": "assets/species/pimenta-racemosa.webp",
+  "credit": "Krzysztof Ziarnek, Kenraiz",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Pimenta_racemosa_kz01.jpg",
+  "file": "File:Pimenta racemosa kz01.jpg"
+ },
+ "Petiveria alliacea": {
+  "img": "assets/species/petiveria-alliacea.webp",
+  "credit": "Wikimedia Commons",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Petiveria_-_Ehret.jpg",
+  "file": "File:Petiveria - Ehret.jpg"
+ },
+ "Leuenbergeria quisqueyana": {
+  "img": "assets/species/leuenbergeria-quisqueyana.webp",
+  "credit": "Dairon Cuevas Riveras",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Leuenbergeria_quisqueyana_9.jpeg",
+  "file": "File:Leuenbergeria quisqueyana 9.jpeg"
+ },
+ "Clusia rosea": {
+  "img": "assets/species/clusia-rosea.webp",
+  "credit": "Forest &amp; Kim Starr",
+  "license": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Starr_010330-0602_Clusia_rosea.jpg",
+  "file": "File:Starr 010330-0602 Clusia rosea.jpg"
+ },
+ "Simarouba glauca": {
+  "img": "assets/species/simarouba-glauca.webp",
+  "credit": "Vinayaraj",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Simarouba_glauca.jpg",
+  "file": "File:Simarouba glauca.jpg"
+ },
+ "Krugiodendron ferreum": {
+  "img": "assets/species/krugiodendron-ferreum.webp",
+  "credit": "Daderot",
+  "license": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Krugiodendron_ferreum_-_McKee_Botanical_Garden_-_Vero_Beach,_Florida_-_DSC03107.jpg",
+  "file": "File:Krugiodendron ferreum - McKee Botanical Garden - Vero Beach, Florida - DSC03107.jpg"
+ },
+ "Coccoloba diversifolia": {
+  "img": "assets/species/coccoloba-diversifolia.webp",
+  "credit": "Wikimedia Commons",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Coccoloba_diversifolia_-_Jacquin.jpg",
+  "file": "File:Coccoloba diversifolia - Jacquin.jpg"
+ },
+ "Metopium toxiferum": {
+  "img": "assets/species/metopium-toxiferum.webp",
+  "credit": "Forest &amp; Kim Starr",
+  "license": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Starr_031108-2123_Metopium_toxiferum.jpg",
+  "file": "File:Starr 031108-2123 Metopium toxiferum.jpg"
+ },
+ "Hippomane mancinella": {
+  "img": "assets/species/hippomane-mancinella.webp",
+  "credit": "Hans Hillewaert",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Hippomane_mancinella_(fruit).jpg",
+  "file": "File:Hippomane mancinella (fruit).jpg"
+ },
+ "Rhizophora mangle": {
+  "img": "assets/species/rhizophora-mangle.webp",
+  "credit": "Roger Culos",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Rhizophora_mangle_MHNT.BOT.2010.12.12.jpg",
+  "file": "File:Rhizophora mangle MHNT.BOT.2010.12.12.jpg"
+ },
+ "Avicennia germinans": {
+  "img": "assets/species/avicennia-germinans.webp",
+  "credit": "Roger Culos",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Avicennia_germinans_MHNT.BOT.2025.31.14.jpg",
+  "file": "File:Avicennia germinans MHNT.BOT.2025.31.14.jpg"
+ },
+ "Laguncularia racemosa": {
+  "img": "assets/species/laguncularia-racemosa.webp",
+  "credit": "Roger Culos",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Laguncularia_racemosa_MHNT.BOT.2025.31.22.jpg",
+  "file": "File:Laguncularia racemosa MHNT.BOT.2025.31.22.jpg"
+ },
+ "Conocarpus erectus": {
+  "img": "assets/species/conocarpus-erectus.webp",
+  "credit": "Roger Culos",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Conocarpus_erectus_MHNT.BOT.2025.31.2.jpg",
+  "file": "File:Conocarpus erectus MHNT.BOT.2025.31.2.jpg"
+ },
+ "Suriana maritima": {
+  "img": "assets/species/suriana-maritima.webp",
+  "credit": "B. navez",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Suriana_maritima_flowers.JPG",
+  "file": "File:Suriana maritima flowers.JPG"
+ },
+ "Ipomoea pes-caprae": {
+  "img": "assets/species/ipomoea-pes-caprae.webp",
+  "credit": "Drajay1976",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:%E0%B4%85%E0%B4%9F%E0%B4%AE%E0%B5%8D%E0%B4%AA%E0%B5%8D_Ipomoea_pes-caprae_02.jpg",
+  "file": "File:അടമ്പ് Ipomoea pes-caprae 02.jpg"
+ },
+ "Melocactus lemairei": {
+  "img": "assets/species/melocactus-lemairei.webp",
+  "credit": "Mary Emily Eaton",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Melocactus_lemairei_The_Cactaceae.jpg",
+  "file": "File:Melocactus lemairei The Cactaceae.jpg"
+ },
+ "Consolea moniliformis": {
+  "img": "assets/species/consolea-moniliformis.webp",
+  "credit": "Another one of my pictures:\n\n\n\nThis photograph was taken by Medium69 (William Crochot) and released under the license stated below. You are free to use it for any purpose as long as you credit the author (William Crochot), the Source (Wikimedia Commons) and the license (CC-BY-SA 4.0) in close relation to the image.\n\n\n\n\n\nPlease do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source RAW. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Consolea_moniliformis_-_91.jpg",
+  "file": "File:Consolea moniliformis - 91.jpg"
+ },
+ "Pilosocereus polygonus": {
+  "img": "assets/species/pilosocereus-polygonus.webp",
+  "credit": "Cactus Island Nursery",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Pilosocereus_polygonus_var._Polygonus.jpg",
+  "file": "File:Pilosocereus polygonus var. Polygonus.jpg"
+ },
+ "Sphagneticola trilobata": {
+  "img": "assets/species/sphagneticola-trilobata.webp",
+  "credit": "Praveenp",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Sphagneticola_trilobata_@_Kottayam.JPG",
+  "file": "File:Sphagneticola trilobata @ Kottayam.JPG"
+ },
+ "Calotropis procera": {
+  "img": "assets/species/calotropis-procera.webp",
+  "credit": "Krzysztof Ziarnek, Kenraiz",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Calotropis_procera_kz03.jpg",
+  "file": "File:Calotropis procera kz03.jpg"
+ },
+ "Magnolia pallescens": {
+  "img": "assets/species/magnolia-pallescens.webp",
+  "credit": "Scott Zona from Miami, Florida, USA",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Magnolia_pallescens.jpg",
+  "file": "File:Magnolia pallescens.jpg"
+ },
+ "Magnolia hamorii": {
+  "img": "assets/species/magnolia-hamorii.webp",
+  "credit": "National Museum of Natural History",
+  "license": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Magnolia_hamorii_R_A_Howard_nmnhbotany_2142278_NMNH-00104038-000001.jpg",
+  "file": "File:Magnolia hamorii R A Howard nmnhbotany 2142278 NMNH-00104038-000001.jpg"
  }
 }
