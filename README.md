@@ -23,7 +23,29 @@ python3 -m http.server 8000
 ```
 
 ## Deploy
-Vercel auto-deploys from `main` branch. `vercel.json` handles clean URLs + security headers + asset caching.
+The live site at growessential.com is served by **GitHub Pages**, not Vercel
+(`curl -sI https://growessential.com` → `server: GitHub.com`).
+
+### Note: `vercel.json` is currently inert
+`vercel.json` declares clean URLs, redirects, asset caching, and these security
+headers:
+
+- `X-Content-Type-Options: nosniff`
+- `X-Frame-Options: SAMEORIGIN`
+- `Referrer-Policy: strict-origin-when-cross-origin`
+- `Permissions-Policy: camera=(), microphone=(), geolocation=()`
+
+GitHub Pages cannot set custom response headers, so **none of them are actually
+applied** — verified: the live response carries none of the four. The file is
+kept (not deleted) so the config is ready if the domain moves back to Vercel or
+another host that honors it. Until then, treat the site as having no
+header-level protections and no CSP; that is why the third-party
+`@supabase/supabase-js` tag in `playbook.html` is version-pinned with an SRI
+`integrity` hash — SRI is the only backstop available.
+
+`cdn.tailwindcss.com` is still loaded unpinned on every page. It cannot take an
+SRI hash (the CDN build generates styles at runtime and its bytes vary), so the
+real fix is a proper Tailwind build step producing a local, hashable CSS file.
 
 ## TODO (v1 polish)
 - [ ] Wire `/land-audit` form to a real backend (n8n webhook → Brevo contact + email notification)

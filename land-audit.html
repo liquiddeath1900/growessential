@@ -131,7 +131,7 @@
             <div>Plain English</div>
           </div>
         </div>
-        <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-5">
+        <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-5">
           <div class="bg-leaf-800/40 border border-leaf-400/20 rounded-2xl p-5">
             <div class="text-3xl mb-3">🌡️</div>
             <div class="font-serif text-lg text-cream mb-1">Climate baseline</div>
@@ -145,7 +145,17 @@
           <div class="bg-leaf-800/40 border border-leaf-400/20 rounded-2xl p-5">
             <div class="text-3xl mb-3">🌳</div>
             <div class="font-serif text-lg text-cream mb-1">What will actually grow</div>
-            <div class="text-sm text-leaf-100">What thrives in your zone, plus the invasives we screen out.</div>
+            <div class="text-sm text-leaf-100">What thrives in your zone, the natives and endemics worth planting, plus the invasives we screen out.</div>
+          </div>
+          <div class="bg-leaf-800/40 border border-leaf-400/20 rounded-2xl p-5">
+            <div class="text-3xl mb-3">🐞</div>
+            <div class="font-serif text-lg text-cream mb-1">What will come after it</div>
+            <div class="text-sm text-leaf-100">The pest and disease pressure your crops face in your zone, and what prevents it.</div>
+          </div>
+          <div class="bg-leaf-800/40 border border-leaf-400/20 rounded-2xl p-5">
+            <div class="text-3xl mb-3">🌱</div>
+            <div class="font-serif text-lg text-cream mb-1">How to start your trees</div>
+            <div class="text-sm text-leaf-100">Which species need grafting rather than seed, and the rootstock direction for your soil.</div>
           </div>
           <div class="bg-leaf-800/40 border border-leaf-400/20 rounded-2xl p-5">
             <div class="text-3xl mb-3">🎯</div>
@@ -408,12 +418,15 @@
   const io = new IntersectionObserver((entries) => entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: 0.12 });
   document.querySelectorAll('.reveal').forEach((el) => { const r = el.getBoundingClientRect(); if (r.top < window.innerHeight) { el.classList.add('in'); } else { io.observe(el); } });
 
-  // Form handler — stub for now, wire to n8n/Brevo later
+  // TODO: submissions are currently DISCARDED — nothing is persisted or emailed.
+  // n8n is dead (dropped 2026-07-05); the intended replacement is a direct
+  // Supabase insert (or Brevo), but the target table does not exist yet.
+  // Never console.log the payload: it carries name, email, location, budget and
+  // the free-text raices_situation financial-hardship field.
   document.getElementById('auditForm')?.addEventListener('submit', async (e) => {
     e.preventDefault();
     if (e.target.website.value) return;
     const data = Object.fromEntries(new FormData(e.target));
-    console.log('Audit request payload:', data);
     document.getElementById('auditForm').classList.add('hidden');
     document.getElementById('auditSuccess').classList.remove('hidden');
     window.scrollTo({ top: 0, behavior: 'smooth' });

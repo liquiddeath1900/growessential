@@ -293,7 +293,10 @@
   <footer class="wrap">GrowEssential — Land Audit Playbook · content served privately from Supabase · confirm pricing before quoting a client.</footer>
 </div>
 
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<!-- Pinned + SRI: a floating @2 tag lets a poisoned CDN response swap this file and steal the owner session JWT. Bump version and recompute the hash together. -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.112.3"
+        integrity="sha384-l8ah+VgaWtk1mvOe9VC+OirC6qHFF4yH7l7mKRidV9MSti3E9F463bMp6ZVN4kuC"
+        crossorigin="anonymous"></script>
 <script>
   const SUPA_URL="https://lpzijtmbdowcshomyenk.supabase.co";
   const SUPA_ANON="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImxwemlqdG1iZG93Y3Nob215ZW5rIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzQwNTM4MDgsImV4cCI6MjA4OTYyOTgwOH0.2GN7eyC8rutMuHrVOc_2e2meMLu1S5YoNViV1zFgzX4";
@@ -1065,8 +1068,11 @@
       const kind=hash.startsWith('crop/')?'crop':'sp';
       const slug=hash.replace(/^(crop|sp)\//,'');
       // scope by kind — the same slug can exist in both tables
-      const card=document.querySelector('#main .gc[data-kind="'+kind+'"][data-slug="'+slug+'"]')
-              || document.querySelector('#main .gc[data-slug="'+slug+'"]');
+      // CSS.escape the interpolated values — a hash containing a quote would
+      // otherwise throw a SyntaxError and kill routing.
+      const kindSel=CSS.escape(kind), slugSel=CSS.escape(slug);
+      const card=document.querySelector('#main .gc[data-kind="'+kindSel+'"][data-slug="'+slugSel+'"]')
+              || document.querySelector('#main .gc[data-slug="'+slugSel+'"]');
       if(!card) return;
       tr=card._tr; cfg=CARDS[tr.closest('table').id]||{};
     }
