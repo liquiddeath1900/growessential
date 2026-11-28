@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#2f5d3a">
+
+  <title>Drone Service (Coming Soon) — GrowEssential</title>
+  <meta name="description" content="Coming soon in the Dominican Republic: a drone service that maps your land, redraws it in 3D and sprays farm-made JADAM inputs where the map says they are needed.">
+  <link rel="canonical" href="https://growessential.com/drone-service">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700;9..144,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: { extend: {
+        colors: {
+          soil:   { 50:'#faf7f0', 100:'#f5f1e8', 200:'#e8dfc8', 300:'#d4c39e', 400:'#b89a6b', 500:'#8a6b3d', 600:'#6b5028', 700:'#4a3719', 800:'#2d2010' },
+          leaf:   { 50:'#f0f7f1', 100:'#d8ebdc', 200:'#a8d2b1', 300:'#6fad7d', 400:'#458859', 500:'#2f5d3a', 600:'#234629', 700:'#172f1b', 800:'#0c1a0e' },
+          rust:   { 400:'#c0573b', 500:'#a8472b', 600:'#8a3923', 700:'#6e2c1a' },
+          cream:  { DEFAULT:'#f5f1e8', dark:'#e8dfc8' }
+        },
+        fontFamily: { serif:['Fraunces','serif'], sans:['Inter','ui-sans-serif','system-ui'] }
+      } }
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; background: #f5f1e8; color: #172f1b; }
+    h1,h2,h3,h4 { font-family: 'Fraunces', serif; letter-spacing: -0.02em; }
+    .display { font-variation-settings: "opsz" 144; }
+    .grain { background-image: radial-gradient(rgba(74,55,25,0.05) 1px, transparent 1px), radial-gradient(rgba(74,55,25,0.03) 1px, transparent 1px); background-size: 24px 24px, 16px 16px; background-position: 0 0, 8px 8px; }
+    .ring-soil { box-shadow: 0 1px 0 0 rgba(74,55,25,0.08), 0 12px 32px -10px rgba(23,47,27,0.22); }
+    .reveal { transition: opacity .8s ease-out, transform .8s ease-out; }
+    .reveal.in { opacity: 1; transform: translateY(0); }
+    .underline-grow { background-image: linear-gradient(currentColor, currentColor); background-size: 0 1.5px; background-repeat: no-repeat; background-position: 0 100%; transition: background-size .4s ease; }
+    .underline-grow:hover { background-size: 100% 1.5px; }
+    .tag { font-size: 10px; letter-spacing: .12em; text-transform: uppercase; }
+  </style>
+  <meta property="og:title" content="Drone Service (Coming Soon) — GrowEssential">
+  <meta property="og:description" content="Coming soon in the Dominican Republic: a drone service that maps your land, redraws it in 3D and sprays farm-made JADAM inputs where the map says they are needed.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://growessential.com/drone-service">
+  <meta property="og:image" content="https://growessential.com/assets/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="GrowEssential — Heal the soil. Grow the rest.">
+  <meta property="og:site_name" content="GrowEssential">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Drone Service (Coming Soon) — GrowEssential">
+  <meta name="twitter:description" content="Coming soon in the Dominican Republic: a drone service that maps your land, redraws it in 3D and sprays farm-made JADAM inputs where the map says they are needed.">
+  <meta name="twitter:image" content="https://growessential.com/assets/og.jpg">
+</head>
+<body class="antialiased">
+
+<nav class="fixed top-0 left-0 right-0 z-50 bg-cream/85 backdrop-blur-md border-b border-soil-200">
+  <div class="max-w-7xl mx-auto px-5 py-4 flex items-center justify-between">
+    <a href="/" class="flex items-center gap-2.5 text-leaf-700 font-serif text-xl font-semibold">
+      <span class="inline-block w-2.5 h-2.5 rounded-full bg-leaf-500"></span>GrowEssential
+    </a>
+    <button id="navToggle" class="md:hidden text-leaf-700 text-2xl" aria-label="Open menu">☰</button>
+    <div class="hidden md:flex items-center gap-8 text-sm text-leaf-700">
+      <a href="/about.html" class="underline-grow">About</a>
+      <a href="/food-forest-design.html" class="underline-grow">Design</a>
+      <a href="/land-audit.html" class="underline-grow">Land Audit</a>
+      <a href="/knowledge-base.html" class="underline-grow">Knowledge</a>
+      <a href="/services.html" class="underline-grow text-leaf-500">Services</a>
+      <a href="/contact.html" class="underline-grow">Contact</a>
+      <div class="inline-flex items-center gap-1.5"><span aria-hidden="true" class="text-leaf-500 text-sm">🌐</span><button data-lang-toggle role="switch" aria-checked="false" aria-label="Language / Idioma" class="relative inline-flex items-center h-7 w-16 rounded-full bg-soil-200 border border-soil-300 text-[10px] font-bold tracking-wide"><span data-seg="en" class="relative z-10 flex-1 text-center transition-colors text-cream">EN</span><span data-seg="es" class="relative z-10 flex-1 text-center transition-colors text-soil-500">ES</span><span data-knob class="absolute top-0.5 left-0.5 h-6 w-[30px] rounded-full bg-leaf-500 shadow transition-transform duration-200"></span></button></div>
+      <a href="https://calendly.com/seamlessflow-ai/30-minute-meeting" target="_blank" rel="noopener" class="bg-leaf-500 hover:bg-leaf-600 text-cream px-5 py-2.5 rounded-full font-medium transition shadow-md shadow-leaf-500/20">Book a Call</a>
+    </div>
+  </div>
+  <div id="mobileNav" class="hidden md:hidden border-t border-soil-200 bg-cream">
+    <div class="max-w-7xl mx-auto px-5 py-3 flex flex-col gap-3 text-leaf-700">
+      <a href="/about.html" class="py-2 border-b border-soil-100">About</a>
+      <a href="/food-forest-design.html" class="py-2 border-b border-soil-100">Design</a>
+      <a href="/land-audit.html" class="py-2 border-b border-soil-100">Land Audit</a>
+      <a href="/knowledge-base.html" class="py-2 border-b border-soil-100">Knowledge</a>
+      <a href="/services.html" class="py-2 border-b border-soil-100 text-leaf-500">Services</a>
+      <a href="/contact.html" class="py-2 border-b border-soil-100">Contact</a>
+      <div class="flex items-center justify-between py-2"><span class="flex items-center gap-2 text-leaf-700"><span aria-hidden="true" class="text-leaf-500">🌐</span>Idioma / Language</span><button data-lang-toggle role="switch" aria-checked="false" aria-label="Language / Idioma" class="relative inline-flex items-center h-8 w-20 rounded-full bg-soil-200 border border-soil-300 text-xs font-bold"><span data-seg="en" class="relative z-10 flex-1 text-center transition-colors text-cream">EN</span><span data-seg="es" class="relative z-10 flex-1 text-center transition-colors text-soil-500">ES</span><span data-knob class="absolute top-0.5 left-0.5 h-7 w-[38px] rounded-full bg-leaf-500 shadow transition-transform duration-200"></span></button></div>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="relative bg-leaf-800 text-cream overflow-hidden pt-36 pb-20 md:pt-48 md:pb-32">
+  <img src="/assets/drone-hero-hills.jpg" alt="A farm drone spraying over tree-covered hills at sunrise" width="1920" height="1080" class="absolute inset-0 w-full h-full object-cover">
+  <div class="absolute inset-0 bg-gradient-to-r from-leaf-800/95 via-leaf-800/55 to-transparent"></div>
+  <div class="absolute inset-0 bg-gradient-to-t from-leaf-800/60 via-transparent to-leaf-800/40"></div>
+  <div class="absolute inset-0 bg-leaf-800/65 md:hidden"></div>
+  <div class="relative max-w-7xl mx-auto px-5">
+    <div class="max-w-3xl reveal in">
+      <div class="tag text-rust-400 mb-6">Coming soon · Drone service</div>
+      <h1 class="display font-serif font-medium text-[clamp(2.5rem,8vw,5.5rem)] leading-[0.98] mb-8">
+        Farm-made inputs.<br>
+        <span class="text-rust-400 italic font-normal">Flown by drone.</span>
+      </h1>
+      <p class="text-lg md:text-xl text-cream/90 max-w-2xl leading-relaxed mb-8">JADAM lets you make your own fertilizer and pest control on the farm, for close to nothing. Drones map the land and put those inputs where they are needed. We're building one service that does both, for farms in the Dominican Republic.</p>
+      <div class="flex flex-wrap gap-x-6 gap-y-2 text-sm text-cream/80">
+        <span class="flex items-center gap-2"><span class="w-1 h-1 rounded-full bg-rust-400"></span>Not flying for clients yet</span>
+        <span class="flex items-center gap-2"><span class="w-1 h-1 rounded-full bg-rust-400"></span>No date promised</span>
+        <span class="flex items-center gap-2"><span class="w-1 h-1 rounded-full bg-rust-400"></span>Dominican Republic first</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- HYBRID MODEL -->
+<section class="bg-cream">
+  <div class="max-w-7xl mx-auto px-5 py-20 md:py-28">
+    <div class="grid md:grid-cols-12 gap-10 items-end mb-12">
+      <div class="md:col-span-6 reveal">
+        <div class="tag text-leaf-500 mb-4">The hybrid model</div>
+        <h2 class="font-serif text-4xl md:text-6xl text-leaf-700 leading-[1.05]">Two tools that<br><span class="italic text-rust-500">fill each other's gaps.</span></h2>
+      </div>
+      <div class="md:col-span-6 md:col-start-7 self-end reveal">
+        <p class="text-lg text-soil-700 leading-relaxed">On its own, each one runs into a wall. Farm-made inputs are cheap but slow to carry across the land. Drones are fast but costly to fill with bought product. Put together, the weak side of one is the strong side of the other.</p>
+      </div>
+    </div>
+    <div class="grid md:grid-cols-3 gap-5">
+      <div class="reveal bg-cream border-soil-200 border rounded-2xl p-7 flex flex-col">
+        <div class="tag text-leaf-500 mb-2">JADAM</div>
+        <div class="font-serif text-2xl text-leaf-700 mb-3">Low-cost inputs you make yourself</div>
+        <p class="text-sm text-soil-700 leading-relaxed mb-4">JADAM is a Korean natural farming method. You make the inputs on your own land from things like leaf mold, plants and water. They cost little enough that you can treat the whole farm and not just the worst corner.</p>
+        <p class="text-xs text-soil-500 leading-relaxed mt-auto">Its limit: somebody has to carry it across the land, tank by tank.</p>
+      </div>
+      <div class="reveal bg-cream border-soil-200 border rounded-2xl p-7 flex flex-col">
+        <div class="tag text-leaf-500 mb-2">Drones</div>
+        <div class="font-serif text-2xl text-leaf-700 mb-3">Eyes and reach across the whole parcel</div>
+        <p class="text-sm text-soil-700 leading-relaxed mb-4">A mapping drone shows the whole farm at once: which blocks are struggling and how the ground is shaped. A spray drone then covers ground that is slow on foot, like hills, small plots and shaded cacao.</p>
+        <p class="text-xs text-soil-500 leading-relaxed mt-auto">Its limit: a drone only applies what you give it, and bought product makes every flight expensive.</p>
+      </div>
+      <div class="reveal bg-leaf-700 text-cream border-leaf-700 border rounded-2xl p-7 flex flex-col">
+        <div class="tag text-rust-400 mb-2">Together</div>
+        <div class="font-serif text-2xl text-cream mb-3">Farm-made inputs, put where the map says</div>
+        <p class="text-sm text-cream/85 leading-relaxed mb-4">The farm makes the inputs. The map shows where they should go. The drone gets them there fast. Then we map again and compare.</p>
+        <p class="text-xs text-cream/60 leading-relaxed mt-auto">That loop is the service: map, plan, make, spray, map again.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="bg-soil-50 border-y border-soil-200">
+  <div class="max-w-7xl mx-auto px-5 py-20 md:py-28 grid md:grid-cols-12 gap-12">
+    <div class="md:col-span-7">
+      <div class="reveal">
+        <div class="tag text-leaf-500 mb-4">How it works</div>
+        <h2 class="font-serif text-4xl md:text-6xl text-leaf-700 leading-[1.05] mb-10">Six steps,<br><span class="italic text-rust-500">in this order.</span></h2>
+      </div>
+      <ol class="space-y-8">
+          <li class="reveal flex gap-5">
+            <div class="font-serif text-3xl text-rust-500 font-light w-10 shrink-0">01</div>
+            <div><div class="font-serif text-xl text-leaf-700 mb-1">We walk the land with you</div><p class="text-sm text-soil-700 leading-relaxed">Before any drone flies, we walk the parcel, mark power lines and houses, and hear what you want from the land.</p></div>
+          </li>
+          <li class="reveal flex gap-5">
+            <div class="font-serif text-3xl text-rust-500 font-light w-10 shrink-0">02</div>
+            <div><div class="font-serif text-xl text-leaf-700 mb-1">The scout drone maps it</div><p class="text-sm text-soil-700 leading-relaxed">One flight records two things: a plant-health map and the shape of the ground.</p></div>
+          </li>
+          <li class="reveal flex gap-5">
+            <div class="font-serif text-3xl text-rust-500 font-light w-10 shrink-0">03</div>
+            <div><div class="font-serif text-xl text-leaf-700 mb-1">We redraw the parcel in 3D</div><p class="text-sm text-soil-700 leading-relaxed">We plan where the water should go, what to plant where, and how people and trucks move through it.</p></div>
+          </li>
+          <li class="reveal flex gap-5">
+            <div class="font-serif text-3xl text-rust-500 font-light w-10 shrink-0">04</div>
+            <div><div class="font-serif text-xl text-leaf-700 mb-1">You make the inputs on your farm</div><p class="text-sm text-soil-700 leading-relaxed">We show your crew the JADAM recipes and how to strain them fine enough to pass through a drone's nozzles.</p></div>
+          </li>
+          <li class="reveal flex gap-5">
+            <div class="font-serif text-3xl text-rust-500 font-light w-10 shrink-0">05</div>
+            <div><div class="font-serif text-xl text-leaf-700 mb-1">The spray drone flies the plan</div><p class="text-sm text-soil-700 leading-relaxed">It follows the route drawn from the map. A crew with backpack sprayers covers what a drone reaches poorly, like the underside of leaves inside a dense tree.</p></div>
+          </li>
+          <li class="reveal flex gap-5">
+            <div class="font-serif text-3xl text-rust-500 font-light w-10 shrink-0">06</div>
+            <div><div class="font-serif text-xl text-leaf-700 mb-1">We map again and compare</div><p class="text-sm text-soil-700 leading-relaxed">Same land, same flight, weeks later. You see what changed, and so do we.</p></div>
+          </li>
+      </ol>
+    </div>
+    <div class="md:col-span-5 grid gap-5 content-start md:pt-24">
+      <img src="/assets/drone-redesign-plan.jpg" alt="An aerial map of a field with the planned routes drawn across it" width="1200" height="900" loading="lazy" class="reveal w-full aspect-[4/3] object-cover rounded-2xl border border-soil-200">
+      <img src="/assets/drone-spray-rice.jpg" alt="A farm drone spraying a green field with mountains behind it" width="1400" height="788" loading="lazy" class="reveal w-full aspect-[4/3] object-cover rounded-2xl border border-soil-200">
+    </div>
+  </div>
+</section>
+
+<!-- MAPPING DRONE -->
+<section class="bg-leaf-50 border-b border-leaf-200">
+  <div class="max-w-7xl mx-auto px-5 py-20 md:py-28">
+    <div class="reveal grid md:grid-cols-12 bg-leaf-800 text-cream rounded-2xl overflow-hidden">
+      <div class="md:col-span-5 bg-black flex items-center">
+        <img src="/assets/drone-map-camera.jpg" alt="Close-up of the mapping drone's camera: four small lenses in a row above one large lens" width="1200" height="675" loading="lazy" class="w-full h-full object-cover">
+      </div>
+      <div class="md:col-span-7 p-7 md:p-10">
+        <div class="tag text-rust-400 mb-3">The mapping drone</div>
+        <div class="font-serif text-2xl md:text-3xl mb-3">It goes first. Here is what it can do</div>
+        <p class="text-base text-cream/90 leading-relaxed mb-3">Mapping always comes first. We walk the land and map it before any spray drone flies.</p>
+        <p class="text-sm text-cream/75 leading-relaxed mb-6">The drone we plan to map with is DJI's Mavic 3 Multispectral. These are the maker's published figures, not our own results.</p>
+        <ul class="space-y-4">
+          <li class="flex gap-3"><span class="text-rust-400 shrink-0 mt-0.5">✓</span><div><div class="font-serif text-lg text-cream">Five cameras in one flight</div><p class="text-sm text-cream/75 leading-relaxed">One takes normal photos. Four record green, red, red-edge and near-infrared light, which is how crop growth gets measured.</p></div></li>
+          <li class="flex gap-3"><span class="text-rust-400 shrink-0 mt-0.5">✓</span><div><div class="font-serif text-lg text-cream">Up to 200 hectares per flight</div><p class="text-sm text-cream/75 leading-relaxed">That is DJI's own test figure, about 494 acres, on a flight time of up to 43 minutes.</p></div></li>
+          <li class="flex gap-3"><span class="text-rust-400 shrink-0 mt-0.5">✓</span><div><div class="font-serif text-lg text-cream">Positions down to the centimeter</div><p class="text-sm text-cream/75 leading-relaxed">With its RTK module, every photo is pinned to where it was taken, so the map lines up with the real ground.</p></div></li>
+          <li class="flex gap-3"><span class="text-rust-400 shrink-0 mt-0.5">✓</span><div><div class="font-serif text-lg text-cream">Follows the slope</div><p class="text-sm text-cream/75 leading-relaxed">It holds its height over hills, maps orchards on sloped land, and the software counts the trees.</p></div></li>
+          <li class="flex gap-3"><span class="text-rust-400 shrink-0 mt-0.5">✓</span><div><div class="font-serif text-lg text-cream">Tells the spray drone where to go</div><p class="text-sm text-cream/75 leading-relaxed">The map becomes a 3D route and a plan that puts more on the blocks that need it and less on the ones that don't.</p></div></li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- WHAT CHANGES -->
+<section class="bg-cream">
+  <div class="max-w-7xl mx-auto px-5 py-20 md:py-28">
+    <div class="reveal mb-12 max-w-3xl">
+      <div class="tag text-leaf-500 mb-4">What it changes</div>
+      <h2 class="font-serif text-4xl md:text-6xl text-leaf-700 leading-[1.05]">What changes<br><span class="italic text-rust-500">on your land.</span></h2>
+    </div>
+    <div class="grid md:grid-cols-2 gap-5">
+      <div class="reveal bg-cream border border-soil-200 rounded-2xl p-7">
+        <div class="font-serif text-xl text-leaf-700 mb-2">You see all of it at once</div>
+        <p class="text-sm text-soil-700 leading-relaxed">A map puts every block on one screen, including the corners nobody walks.</p>
+      </div>
+      <div class="reveal bg-cream border border-soil-200 rounded-2xl p-7">
+        <div class="font-serif text-xl text-leaf-700 mb-2">Inputs go where they are needed</div>
+        <p class="text-sm text-soil-700 leading-relaxed">The spray plan follows the map, block by block, in place of one blanket pass over everything.</p>
+      </div>
+      <div class="reveal bg-cream border border-soil-200 rounded-2xl p-7">
+        <div class="font-serif text-xl text-leaf-700 mb-2">Hard ground gets covered</div>
+        <p class="text-sm text-soil-700 leading-relaxed">Hills, small plots, shaded cacao and land near houses and water are slow on foot and out of reach for planes.</p>
+      </div>
+      <div class="reveal bg-cream border border-soil-200 rounded-2xl p-7">
+        <div class="font-serif text-xl text-leaf-700 mb-2">You keep a dated record</div>
+        <p class="text-sm text-soil-700 leading-relaxed">Every map carries its date. Season after season, you can show a bank, a buyer or a certifier what the land looked like and what was done.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SAID PLAINLY -->
+<section class="relative bg-leaf-800 text-cream overflow-hidden">
+  <div class="absolute inset-0 grain opacity-30"></div>
+  <div class="relative max-w-7xl mx-auto px-5 py-20 md:py-28 grid md:grid-cols-12 gap-10">
+    <div class="md:col-span-5 reveal">
+      <div class="tag text-rust-400 mb-4">Said plainly</div>
+      <h2 class="font-serif text-4xl md:text-6xl leading-[1.05]">What we know,<br><span class="italic text-rust-400">and what we don't.</span></h2>
+    </div>
+    <div class="md:col-span-7 reveal">
+      <ul class="space-y-4 text-cream/85 text-lg leading-relaxed">
+        <li class="flex gap-3"><span class="text-rust-400 shrink-0 mt-0.5">•</span><span>We are not flying for clients yet. The aircraft and the Dominican aviation permits come first.</span></li>
+        <li class="flex gap-3"><span class="text-rust-400 shrink-0 mt-0.5">•</span><span>We have not found published results for JADAM inputs sprayed by drone. We will keep our own records and share what they show.</span></li>
+        <li class="flex gap-3"><span class="text-rust-400 shrink-0 mt-0.5">•</span><span>A drone covers the top of the canopy best. Leaf undersides and the inside of a dense tree still need a backpack sprayer, so the plan uses both.</span></li>
+        <li class="flex gap-3"><span class="text-rust-400 shrink-0 mt-0.5">•</span><span>If your farm is certified organic, your certifier has to approve farm-made inputs before we use them.</span></li>
+        <li class="flex gap-3"><span class="text-rust-400 shrink-0 mt-0.5">•</span><span>We will not put a number on savings until our own land proves one.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="bg-cream">
+  <div class="max-w-5xl mx-auto px-5 py-24 md:py-32 text-center">
+    <div class="reveal">
+      <div class="tag text-leaf-500 mb-6">Stay in the loop</div>
+      <h2 class="font-serif text-5xl md:text-7xl text-leaf-700 leading-[1.05] mb-8">Want to know <span class="italic text-rust-500">when it opens?</span></h2>
+      <p class="text-xl text-soil-700 max-w-2xl mx-auto mb-12 leading-relaxed">Send one email. We'll write back when the service is ready to fly.</p>
+      <a href="mailto:hello@growessential.com?subject=Drone%20service%20%E2%80%94%20tell%20me%20when%20it%20opens" class="bg-leaf-700 hover:bg-leaf-600 text-cream px-10 py-5 rounded-full font-semibold transition shadow-2xl shadow-leaf-700/30 inline-flex items-center gap-2 text-lg">Tell me when it opens</a>
+      <p class="text-xs text-soil-500 mt-12">Images: DJI Agriculture, for illustration. Not our aircraft or client land. GrowEssential is not affiliated with DJI.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-leaf-800 text-cream/80">
+  <div class="max-w-7xl mx-auto px-5 py-16 grid md:grid-cols-12 gap-10 text-sm">
+    <div class="md:col-span-5">
+      <a href="/" class="flex items-center gap-2.5 text-cream font-serif text-2xl font-semibold mb-4">
+        <span class="inline-block w-3 h-3 rounded-full bg-leaf-400"></span>GrowEssential
+      </a>
+      <p class="text-cream/60 max-w-md leading-relaxed">Soil-first regenerative agriculture, food forest design, and consulting. Working from the United States; exploring across the Dominican Republic.</p>
+    </div>
+    <div class="md:col-span-3">
+      <div class="font-serif text-cream mb-4 text-lg">Site</div>
+      <ul class="space-y-3 text-cream/70">
+        <li><a href="/about.html" class="hover:text-cream underline-grow">About</a></li>
+        <li><a href="/food-forest-design.html" class="hover:text-cream underline-grow">Food Forest Design</a></li>
+        <li><a href="/land-audit.html" class="hover:text-cream underline-grow">Free Land Audit</a></li>
+        <li><a href="/knowledge-base.html" class="hover:text-cream underline-grow">Knowledge Base</a></li>
+        <li><a href="/services.html" class="hover:text-cream underline-grow">Services & Pricing</a></li>
+        <li><a href="/contact.html" class="hover:text-cream underline-grow">Contact</a></li>
+      </ul>
+    </div>
+    <div class="md:col-span-4">
+      <div class="font-serif text-cream mb-4 text-lg">Get in touch</div>
+      <ul class="space-y-3 text-cream/70">
+        <li><a href="mailto:hello@growessential.com" class="hover:text-cream">hello@growessential.com</a></li>
+        <li class="pt-3 text-xs text-cream/40">© 2026 GrowEssential. All rights reserved.</li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<!-- MOBILE STICKY CTA -->
+<div id="stickyCta" class="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-cream/95 backdrop-blur border-t border-soil-200 px-4 py-3 shadow-2xl translate-y-full transition-transform duration-300">
+  <a href="https://calendly.com/seamlessflow-ai/30-minute-meeting" target="_blank" rel="noopener" class="block bg-leaf-500 hover:bg-leaf-600 text-cream text-center px-5 py-3 rounded-full font-semibold transition">Book Free 30-min Call →</a>
+</div>
+<div class="md:hidden h-20"></div>
+
+<script>
+  document.getElementById('navToggle')?.addEventListener('click', () => document.getElementById('mobileNav').classList.toggle('hidden'));
+  // Sticky mobile CTA — appears only after scrolling past the hero
+  const stickyCta = document.getElementById("stickyCta");
+  const toggleSticky = () => stickyCta?.classList.toggle("translate-y-full", window.scrollY < window.innerHeight * 0.7);
+  window.addEventListener("scroll", toggleSticky, { passive: true });
+  toggleSticky();
+  document.body.classList.add('js-anim');
+  const io = new IntersectionObserver((entries) => entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach((el) => { const r = el.getBoundingClientRect(); if (r.top < window.innerHeight) { el.classList.add('in'); } else { io.observe(el); } });
+</script>
+
+<script src="/assets/es.js"></script>
+<script src="/assets/i18n.js"></script>
+</body>
+</html>
